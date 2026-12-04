@@ -415,11 +415,31 @@ cableData,
 }
 
 ).addTo(map);
+
+map.createPane("protectedAreas");
+map.getPane("protectedAreas").style.zIndex = "430";
+
+const marineProtectedAreaLayer = L.geoJSON(tangGwanMpaData, {
+    pane: "protectedAreas",
+    style: {
+        color: "#087f8c",
+        weight: 2,
+        fillColor: "#2aa198",
+        fillOpacity: 0.18
+    },
+    onEachFeature: (feature, layer) => {
+        layer.bindPopup(
+            feature.properties?.name || "Tang.ɢwan — ḥačxʷiqak — Tsig̱is Marine Protected Area"
+        );
+    }
+}).addTo(map);
+
 /* =========================================================
 SIDEBAR
 ========================================================= */
 
 addOverlayToggle(cableLayer, "ONC cables");
+addOverlayToggle(marineProtectedAreaLayer, "Tang.ɢ̱wan – ḥačxʷiqak – Tsig̱is MPA");
 addCursorCoordinates();
 
 // Scale bar (metric only), bottom left under the coordinates readout
