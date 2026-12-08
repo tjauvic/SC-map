@@ -1,0 +1,59 @@
+# Data Exploration Map
+
+Where the 24 holes are, what data exists for each, and what the seafloor and the CORK look like below the surface. Use the map to find holes and data; use the 3D viewer to see the geology and the instruments.
+
+::: {.panel-tabset}
+
+## Map
+```{=html}
+<iframe src="https://tjauvic.github.io/SC-map/" title="Solid Carbon Data Explorer map"
+  style="width:100%; height:80vh; min-height:520px; border:1px solid #d0d7de; border-radius:6px;"
+  loading="lazy" allowfullscreen></iframe>
+```
+[Open the map full screen](https://tjauvic.github.io/SC-map/){target="_blank"}. Search a hole, filter
+by the data you need, and click a hole to see links to its data.
+
+## 3D Viewer
+```{=html}
+<iframe src="https://tjauvic.github.io/SC-map/3d/" title="Solid Carbon 3D Explorer"
+  style="width:100%; height:80vh; min-height:520px; border:1px solid #d0d7de; border-radius:6px;"
+  loading="lazy" allowfullscreen></iframe>
+```
+
+[Open the 3D viewer full screen](https://tjauvic.github.io/SC-map/3d/){target="_blank"}. Switch
+between the to-scale and 5x vertical seafloor models and the CORK at Hole 327-U1362A.
+
+:::
+
+## The 24 Holes
+
+Priority groups are organized by role in the Solid Carbon study: **Primary** covers the injection site and the key monitoring holes; **Secondary** covers the nearby hydrate
+sites commonly used to characterize the locale; **Reference** marks the regional comparison holes. Available data lists product families with non-zero records in the handbook's coverage data; it does not include every LORE report.
+
+| Expedition | Site | Hole | Priority | Available data |
+|---|---|---|---|---|
+| 327 | U1362 | A | Primary | GRA, ICP-AES, core images, MAD, MS, NGR, P-wave, reflectance, paleomagnetism, thermal conductivity, XRD |
+| 327 | U1362 | B | Primary | Core images |
+| 168 | 1026 | A | Secondary | AVS, carbonate, downhole temperature, gas, GRA, interstitial water, MAD, MS, NGR, P-wave, reflectance, thermal conductivity, XRD |
+| 168 | 1026 | B | Secondary | Downhole temperature, GRA, MAD, MS, NGR, XRD |
+| 168 | 1026 | C | Primary | Carbonate, downhole temperature, gas, GRA, interstitial water, MAD, MS, NGR, reflectance, thermal conductivity, XRD |
+| 168 | 1027 | A | Secondary | GRA, MS, NGR, P-wave |
+| 168 | 1027 | B | Secondary | AVS, carbonate, downhole temperature, gas, GRA, interstitial water, MAD, MS, NGR, P-wave, reflectance, thermal conductivity, XRD |
+| 168 | 1027 | C | Secondary | Carbonate, gas, GRA, interstitial water, MAD, MS, NGR, reflectance, thermal conductivity, XRD |
+| 301 | U1301 | A | Secondary | No records for the listed product families |
+| 301 | U1301 | B | Secondary | Core images, MAD, MS, thermal conductivity, XRD |
+| 301 | U1301 | C | Secondary | AVS, carbonate, gas, GRA, interstitial water, core images, MAD, MS, point MS, NGR, P-wave, reflectance, thermal conductivity, XRD |
+| 301 | U1301 | D | Secondary | Gas, interstitial water, core images |
+| 328 | U1364 | A | Secondary | No records for the listed product families |
+| 146 | 889 | A | Secondary | AVS, carbonate, core images, downhole temperature, gas, interstitial water, MAD, MS, thermal conductivity |
+| 146 | 889 | B | Secondary | Carbonate, gas, GRA, interstitial water, MAD, MS, P-wave, thermal conductivity |
+| 146 | 889 | C | Secondary | No records for the listed product families |
+| 146 | 889 | D | Secondary | Downhole temperature, gas, MAD |
+| 311 | U1327 | A | Secondary | No records for the listed product families |
+| 311 | U1327 | B | Secondary | AVS, carbonate, gas, GRA, interstitial water, core images, MAD, MS, P-wave, reflectance, thermal conductivity, XRD |
+| 311 | U1327 | C | Secondary | AVS, carbonate, gas, GRA, interstitial water, core images, MAD, MS, P-wave, reflectance, thermal conductivity, XRD |
+| 311 | U1327 | D | Secondary | Gas, interstitial water, core images, MAD, reflectance, XRD |
+| 311 | U1327 | E | Secondary | Gas, GRA, interstitial water, core images, MAD, MS, P-wave, reflectance, thermal conductivity, XRD |
+| 146 | 891 | B | Reference | AVS, carbonate, gas, interstitial water, MAD, MS, thermal conductivity |
+| 146 | 892 | D | Reference | AVS, downhole temperature, gas, GRA, interstitial water, MAD, MS, P-wave, thermal conductivity |
+|

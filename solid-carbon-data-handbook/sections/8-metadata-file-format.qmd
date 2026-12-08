@@ -1,0 +1,4 @@
+# Metadata and File Formats
+::: {.callout-note title="Stub"}
+Types of data files. Tools to see them. Tracking strategy of metadata.
+:::

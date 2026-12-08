@@ -1,0 +1,72 @@
+# Magnetic Susceptibility {#sec-ms}
+
+::: {.badge-unverified}
+Sourced from Proc. IODP 327; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Measures:** how strongly a material becomes magnetized in an applied field (dimensionless) ·
+**Instruments:** WRMSL loop sensor (whole-round) and SHMSL point sensor (split archive half) ·
+**Spacing (Exp 327 hard rock):** 1 cm · **LORE reports:** `ms` (whole-round), `mspoint` (point) ·
+**Holes with data:** 327-U1362A
+:::
+
+## In plain language
+Susceptibility tells you how much magnetic mineral, mostly iron oxides, is in the rock. Fresh
+basalt has a lot, so it reads high. Clays formed when basalt alters have far less, so they read
+low. That makes it a quick, non-destructive way to spot changes in rock type and degree of
+alteration. It is *not* the rock's natural magnetization; that is the paleomagnetism page.
+
+## How it was collected
+- **Whole-round (`ms`).** Core sections pass through a coil sensor (Bartington MS2C, 8.8 cm
+  diameter, 565 Hz) on the Whole-Round Multisensor Logger. On Expedition 327 hard rock this was
+  measured every 1 cm with a 5 s integration.
+- **Point (`mspoint`).** After splitting, a Bartington MS2E point sensor on the Section Half
+  Multisensor Logger touches the archive half (covered in clear plastic wrap), every 1 cm. A laser
+  surface analyzer records cracks and voids as an independent check.
+
+## What typical values look like
+At Hole U1362A the highest values are in massive lava flows (Cores 17R and 18R, about 458 and
+463 mbsf), up to roughly 3300 x 10^-6 SI. Pillow lava and sheet flows are mostly below
+1500 x 10^-6 SI.
+
+## Quality and caveats
+::: {.callout-warning title="Values from broken or partly filled core read low"}
+Hard rock rarely fills the liner and comes up in pieces. The expedition made no correction for
+incomplete filling, discontinuities, or gaps left where whole rounds were removed for
+microbiology. Treat low values in poorly recovered intervals as a recovery effect, not geology.
+:::
+
+::: {.callout-warning title="A volume correction is applied off-line, and may or may not be in your file"}
+The core (66 mm) is smaller than the coil (88 mm), so the Methods say a factor of 0.68 must be
+applied afterwards (Blum, 1997). Check whether your export is corrected. This could not be
+confirmed from the source text.
+:::
+
+::: {.callout-note title="Resolution is about +/-4 cm"}
+Material that is not continuous over roughly 8 cm is underestimated.
+:::
+
+::: {.callout-note title="Point data can contain spurious readings"}
+The point sensor skips empty intervals but does not detect small cracks. The Methods advise
+editing such readings out before use. In large continuous pieces (e.g., Cores 12R and 16R) point
+and whole-round values can differ by as much as 500 x 10^-6 SI.
+:::
+
+::: {.callout-note title="Check the units in your export"}
+The Expedition 327 text quotes values in 10^-6 SI, while the instrument's native readout is in
+10^-5 SI units. Confirm which the column header says before comparing.
+:::
+
+**Quality control used:** a freshwater-filled liner passed through the logger after every core;
+the coil was calibrated against a magnetite-epoxy standard to about +/-5%.
+
+## Get the data for your holes
+```{ojs}
+//| echo: false
+report_names = ["ms", "mspoint"]
+```
+{{< include ../_links.qmd >}}
+
+## Sources
+Expedition 327 Scientists (2011), Methods and Site U1362 (Physical properties); Blum (1997).

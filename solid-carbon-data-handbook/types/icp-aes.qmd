@@ -1,0 +1,47 @@
+# ICP-AES Solid Geochemistry {#sec-icpaes}
+
+::: {.quick-facts}
+Measures: major element oxides (wt%) and selected trace elements (ppm)
+Instruments: inductively coupled plasma atomic emission spectrometer
+Spacing: discrete samples
+LORE reports: `icpaes`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+A rock or sediment powder is dissolved and its elements indentified by the light they emit. It is the main shipboard measure of bulk composition and alteration.
+
+## How it was collected
+
+Working-half samples are powdered. Hard-rock powders are ignitied, fused with lithium metaborate flux and dissolved in dilut nitric acid. Preparation differs by expedition especically for sediment.
+
+## What typcial values look like
+A general guideline is hard to provide given elemental make up of rocks and sediments vary.
+
+## Quality and caveats
+
+::: {.callout-warning title="Check the totals"}
+Oxide totals far from 100 wt% suggest incomplete fusion or other problems.
+:::
+
+::: {.callout-warning title="Ignited basis and alteration"}
+Check whether values are on an ignited basis before comparing with other datasets. Altered samples may not represent the original composition.
+:::
+
+::: {.callout-note title="Several wavelengths"}
+An element may be reported at more than one wavelength. Check which one the expedition preferred.
+:::
+
+Quality control used: certified rock standards, replicate analyses and drift correction.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["icpaes"]  // confirm identifier in LORE
+```
+
+{{< include ../_links.qmd >}}
+
+## Source

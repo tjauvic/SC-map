@@ -1,0 +1,54 @@
+# Paleomagnetism {#sec-pmag}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: remanent magnetization direction (declination, inclination) and intensity
+Instruments: superconducting rock magnetometer (SRM); spinner magnetometer for discrete samples
+Spacing: continuous along archive halves; discrete cubes at selected depths
+LORE reports: `srmsection`, `srmdiscrete`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+Rocks and sediment can keep a record of Earth's magentic field from when they formed. Reversals of that field help date cores. This is different to magnetic susceptibility which is the magnetic reponsed to a field applied in the lab.
+
+## How it was collected
+
+**Section halves (`srmseciton`).** Natural remenance is measured on archive halves, then again after stepwise alternating-field demagnetization, often up to about 20 mT.
+
+**Discrete samples (`srmdiscrete`).** Cubers or minicores get more detailed alternating-field or thermal demagnetization.
+
+## What typical values look like
+
+Intenisty spans many orders of magnituede, from weak carbonate to strong basalt. Away from the quator, normal and reversed polarity usually show as inclinations of opposite sign.
+
+## Quality and caveats
+
+::: {.callout-warning title="Drilling overprint"}
+The drill string can impose a magnetization, often steeply downward. Do not interpret the raw natural remanence alone; use demagnetized steps.
+:::
+
+::: {.callout-warning title="Declination may be meaningless"}
+Rotary (RCB) cores and rotated hard-rock pieces have no known azimuth. APC declination needs core orientation data and correction.
+:::
+
+::: {.callout-warning title="Section ends and disturbance"}
+The sensors integrate over several centimeters (about 7 to 9 cm), so values near section ends, voids and disturbed intervals are unreliable. Exp 401 deleted data within 5 cm of section ends.
+:::
+
+Quality control used: tray background correction and instrument noise checks.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["srmsection", "srmdiscrete"]  // confirm "srmdiscrete" in LORE
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources

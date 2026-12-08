@@ -1,0 +1,50 @@
+# Core Images and RGB {#sec-images}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: high-resolution photographs and red, green, blue pixel values
+Instruments: Section Half Imaging Logger (SHIL), linescan camera
+Resolution: roughly 10 to 20 lines per mm, depending on expedition
+LORE reports: `lsimg` (images), `rgb` (color channels)
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+Each archive half is photographed soon after splitting. The images are the main visual record of the core, and the RGB values give a very fine-scale brightness and color profile.
+
+## How it was collected
+
+The split surface is cleaned and scanned line by line under LED lighting. Gaps where whole-round samples were removed are usually marked with labeled foam spacers. Some recent expeditions also took X-ray linescan images, which are a separate data type.
+
+## What typical values look like
+
+RGB values are relative pixel intensities (usually 0 to 255). Higher means brighter in that channel.
+
+## Quality and caveats
+
+::: {.callout-warning title="RGB is not calibrated color"}
+Use it for relative changes. Surface wetness, roughness and lighting affect values. For quantitative color, use color reflectance.
+:::
+
+::: {.callout-warning title="Exclude non-core material"}
+Foam spacers, cracks, shadows and labels appear in the image and can appear in RGB profiles.
+:::
+
+::: {.callout-note title="Oxidation and drying"}
+Appearance changes with time, so the image shows the core as it was when scanned.
+:::
+
+Quality control used: camera and lighting calibration according to shipboard procedure.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["lsimg", "rgb"]  // confirm "rgb" in LORE
+```
+
+{{< include ../_links.qmd >}}

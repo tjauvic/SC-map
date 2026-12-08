@@ -1,0 +1,50 @@
+# Natural Gamma Radiation {#sec-ngr}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: gamma rays emitted naturally by the core (counts per second)
+Instruments: Natural Gamma Radiation Logger (NGRL), whole-round
+Spacing: typically 10 cm
+LORE reports: `ngr`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+Potassium, uranium, and thorium give off gamma rays. Clays, volcanic ash and altered rock often contain more of these than clean carbonate or fresh basalt, so the signal helps track lithology and correlate cores with downhole logs.
+
+## How it was collected
+
+Eight NaI (Sodium Iodide) detectors spaced 20 cm apart sit inside lead and active plastic shieliding. Each core section is measured at two positons (16 total readings). Count time is commonly five minutes per position, but varies by check specific expedtion's methods.
+
+## What typical values look like
+
+Carbonate often below 15 cps. Clay rich seidment about 30 to 80 cps. Organic-rich or K-rich intervals higher. Compare relative counts, not absolute numbers.
+
+## Quality and Caveats
+
+::: {.callout-warning title="Counts depend on how much material is there"}
+Broken, narrow or partly filled core reads low. Low values in poorly recovered intervals may be a volume effect.
+:::
+
+::: {.callout-note title="Short sections and edges"}
+Short sections may be skipped (under 50 cm on some expeditions). Spikes from section ends, cracks,
+caps and drill debris may need removal.
+:::
+
+Quality control used: energy calibration with ^137^Cs and ^60^Co sources; background counts are
+subtracted.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["ngr"]
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources

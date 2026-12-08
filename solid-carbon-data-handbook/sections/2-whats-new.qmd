@@ -1,0 +1,9 @@
+# What's New
+
+A running log of changes, newest first.
+
+## December 2026
+- **7 December.** Updated data product types sections using IODP technical notes and shipboard methods reports.
+
+## November 2026
+- **30 November.** Handbook initial draft created.

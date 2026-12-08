@@ -1,0 +1,46 @@
+# Color Reflectance {#sec-rsc}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: reflected light spectrum, summarized as L\*, a\*, b\* ·
+Instruments: spectrophotometer on the SHMSL (split archive half) ·
+Spacing: commonly 2 cm; varies by expedition ·
+LORE reports: `rsc` ·
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+This puts numbers on color. L\* is lightness, a\* runs from green to red and b\* from blue to yellow. Lightness often tracks carbonate versus clay or organic content, so it is useful for spotting cycles.
+
+## How it was collected
+
+The archive half, covered in clear plastic wrap, is measured at set intervals. Spectra cover the visible range and into the near infrared (roughly 380 to 900 nm in 2 nm bins) and are calibrated against white and black references.
+
+## What typical values look like
+
+L\* runs from 0 (black) to 100 (white). Rule of thumb: carbonate-rich sediment often 60 to 80; dark clay or basalt often 25 to 45.
+
+## Quality and caveats
+
+::: {.callout-warning title="Color changes after splitting"}
+Cores oxidize and dry, so color can change with time between splitting and measurement.
+:::
+
+::: {.callout-warning title="Cracks, voids and uneven surfaces"}
+Poor sensor contact gives spurious readings. Edit these out before use.
+:::
+
+Quality control used: white and black reference calibration.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["rsc"]  // confirm identifier in LORE
+```
+
+{{< include ../_links.qmd >}}

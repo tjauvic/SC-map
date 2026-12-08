@@ -1,0 +1,26 @@
+# Data Access
+::: {.callout-note title="Stub"}
+Where and how to access each type of data
+:::
+
+This page is about *how to get availble data*. For an understanding of the available data types, view `Data Products`.
+
+## Which method to use?
+
+At the moment there are 2 ways of accesing the LORE data.
+
+First, following a link from the data-exploration page or from a data-products sub page will lead you to the LORE query request page for the data type. From this page you can copy and paste the output into an excel or google sheets document to get a local copy of the table.
+
+Second, the results of most LORE queries for the 24 boreholes of interest have been archived in the solid carbon google drive. Download and the file with the matching query and hole in its name.
+
+## Coming soon?
+
+Potentially the option to access the data directly through Oceans 3.0 if data is ingested.
+
+## How to access the data through the site
+- Currently these will link directly to the original LORE records, but can be changed to link to Oceans 3.0 after records are ingested, or to the google sheet if preffered.
+- If looking for a specific measuremnent type, go to the associated types page to see a list of boreholes with matching records
+- If looking for all the available data for a partiuclar hole, go to the data exploration page and scroll down to the table at the bottom for a list of available data types organized by hole
+
+
+##

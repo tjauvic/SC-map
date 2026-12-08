@@ -1,0 +1,35 @@
+# Data Products
+
+A data product here is one kind of measurement on core, held in LORE as a named report. Each has its own page, written in plain language and built to the same pattern, so once you have read one you can read the rest.
+
+## How each product page is laid out
+
+1. **In plain language.** What is being measured and why it matters.
+2. **How it was collected.** The instrument and settings.
+3. **What typical values look like.** So you can spot a suspicious number.
+4. **Quality and caveats.** What to watch out for, each as its own box.
+5. **Get the data for your holes.** A table of links into LORE.
+6. **Sources.** Where each claim comes from.
+
+| Product | LORE reports | Holes with records | Page status |
+|---|---|---|---|
+| [Carbonate, carbon and nitrogen](../types/carbon-carbonate.qmd) | `carbonates` | varies by expedition | awaiting expert review |
+| [Color reflectance](../types/color-reflectance.qmd) | `rsc` | varies by expedition | awaiting expert review |
+| [Core images and RGB](../types/core-imaging.qmd) | `lsimg`, `rgb` | varies by expedition | awaiting expert review |
+| [Formation temperature](../types/downhole-temperature.qmd) | `dhtemp` | varies by expedition | awaiting expert review |
+| [Gas safety and source rock analysis](../types/gas.qmd) | `gaselements`, `sra` | varies by expedition | awaiting expert review |
+| [Gamma ray attenuation bulk density](../types/gamma-ray-attenuation.qmd) | `gra` | 327-U1362A | awaiting expert review |
+| [ICP-AES solid geochemistry](../types/icp-aes.qmd) | `icpaes` | varies by expedition | awaiting expert review |
+| [Interstitial water chemistry](../types/interstitial-water.qmd) | `iw` | varies by expedition | awaiting expert review |
+| [Magnetic susceptibility](../types/magnetic-susceptibility.qmd) | `ms`, `mspoint` | 327-U1362A | awaiting expert review |
+| [Moisture and density](../types/moisture-and-density.qmd) | `mad` | 327-U1362A (73 records), 301-U1301B (12) | awaiting expert review |
+| [Natural gamma radiation](../types/natural-gamma-ray.qmd) | `ngr` | 327-U1362A | awaiting expert review |
+| [Paleomagnetism](../types/paleomagnetism.qmd) | `srmsection`, `srmdiscrete` | varies by expedition | awaiting expert review |
+| [P-wave velocity](../types/pulse-wave-velocity.qmd) | `pwl`, `pwc`, `pwb` | varies by expedition | awaiting expert review |
+| [Sediment strength](../types/strength.qmd) | `avs`, `torvane`, `pen` | varies by expedition | awaiting expert review |
+| [Thermal conductivity](../types/thermal-conductivity.qmd) | `tcon` | 327-U1362A (6 records) | awaiting expert review |
+| [X-ray diffraction](../types/x-ray-diffraction.qmd) | `xrd` | varies by expedition | awaiting expert review |
+
+## How the products relate
+
+Several products measure related properties in different ways, and the pages point out where they disagree. For example, GRA gives density continuously along the whole core, while MAD gives density on chosen discrete samples. Magnetic susceptibility, GRA and natural gamma radiation are all non-destructive scans along the core, while MAD, discrete P-wave velocity and thermal conductivity come from separate samples or probes. Use the caveats on each page before comparing them.

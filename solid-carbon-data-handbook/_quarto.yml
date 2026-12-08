@@ -1,0 +1,55 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - style.css
+    - data/**
+    - images/**
+
+book:
+  navbar:
+    background: transparent
+    title: |
+      Solid Carbon Data Handbook<br><span class="navbar-subtitle">Integrating Subsurface and Borehole Data</span>
+    logo: "images/logo.png"
+    logo-alt: "Book Logo"
+    search: false
+  search: true
+  chapters:
+    - index.qmd
+    - sections/2-whats-new.qmd
+    - sections/3-data-exploration-map.qmd
+    - part: sections/4-data-products.qmd
+      chapters:
+        - types/carbon-carbonate.qmd
+        - types/color-reflectance.qmd
+        - types/core-imaging.qmd
+        - types/downhole-temperature.qmd
+        - types/gas.qmd
+        - types/gamma-ray-attenuation.qmd
+        - types/icp-aes.qmd
+        - types/interstitial-water.qmd
+        - types/magnetic-susceptibility.qmd
+        - types/moisture-and-density.qmd
+        - types/natural-gamma-ray.qmd
+        - types/paleomagnetism.qmd
+        - types/pulse-wave-velocity.qmd
+        - types/strength.qmd
+        - types/thermal-conductivity.qmd
+        - types/x-ray-diffraction.qmd
+    - sections/5-data-access.qmd
+    - sections/6-data-quality-qaqc.qmd
+    - sections/7-data-citation-licensing.qmd
+    - sections/8-metadata-file-format.qmd
+    - sections/9-core-gallery.qmd
+    - sections/10-science-publications.qmd
+format:
+  html:
+    page-layout: full
+    theme: cosmo
+    smooth-scroll: true
+    toc: true
+    tbl-colwidths: false
+    toc-depth: 2
+    number-sections: false
+    css: style.css

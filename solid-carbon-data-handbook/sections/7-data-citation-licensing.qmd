@@ -1,0 +1,4 @@
+# Data Citation and Licensing
+::: {.callout-note title="Stub"}
+How to cite data, generate dois, give proper credit.
+:::

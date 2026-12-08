@@ -1,0 +1,38 @@
+---
+body-classes: handbook-home
+---
+
+# Introduction
+
+## Solid Carbon Data Handbook
+*This handbook strives to be a one-stop shop for the Solid Carbon research community and those interested in exploring the data driving the research. Bringing together a variety of data products and metadata across multiple research organizations to facilitate data discovery and use.*
+
+## How can this handbook help you?
+This handbook is intended to be a living document that wil grow and change as the Solid Carbon project progresses, however, there are a few key functions that it can serve for the community now:
+
+1. **Data discovery**: The handbook provides a variety of data from a range of sources  in a structured and accessible way, allowing researchers to esily find the data they need for thier work.
+2. **Data access**: The handbook provides information on how to access the data, including links.
+3. **Data understanding**: The handbook provides information on the data products, including how they were collected, what they measure, and how to interpret them. This can help researchers understand the data and use it effectively in their work.
+4. **Find publications**: The handbook provides information on the pulbications that are assosciated with the Solid Carbon project, enabling better discoverability of research built upon the data.
+
+## About the Solid Carbon project
+The solid carbon project is a trans-disciplinary research effort to improve our understanding of the carbon removal and sequestration capacity of oceanic basalt to mitigate the effects of excess greenhouse gas emissions.   This assessment considers the geological, biological, economic, and social considerations required to demonstrate the effectiveness of the approach along with the planning required to scale up the approach to address climate needs. The project is funded by the Canadian government through the New Frontiers in Research Fund (NFRF). For more information about the solid carbon project visit [solidcarbon.ca](https://www.solidcarbon.ca).
+
+
+## Where to start
+| If you want to... | Go to |
+|---|---|
+| See which holes exist and where they are | [3. Data Exploration Map](sections/3-data-exploration-map.qmd) |
+| Understand a measurement type | [4. Data Products](sections/4-data-products.qmd) |
+| Get the data | [5. Data Access](sections/5-data-access.qmd) |
+| Judge whether the data are fit for your use | [6. Data Quality & QA/QC](sections/6-data-quality-qaqc.qmd) |
+| Cite the data, or check reuse terms | [7. Data Citation & Licensing](sections/7-data-citation-licensing.qmd) |
+| Know what is in a file and what the columns mean | [8. Metadata & File Format](sections/8-metadata-file-format.qmd) |
+| See the cores themselves | [9. Core Gallery](sections/9-core-gallery.qmd) |
+| Find the papers and reports behind the data | [10. Science and Publications](sections/10-science-publications.qmd) |
+| See what changed recently | [2. What's New](sections/2-whats-new.qmd) |
+
+
+## Draft Status
+sections marked with "awaiting expert review" are drafted from the published expedtion methods and have not been checked by a specialist.
+

@@ -1,0 +1,54 @@
+# Gas Safety and Source Rock Analysis {#sec-gas}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: light hydrocarbon gases (ppmv); pyrolysis S1, S2, S3, Tmax ·
+Instruments: gas chromatograph; source rock pyrolysis analyzer ·
+Spacing: headspace gas routinely in sediment; pyrolysis on selected samples ·
+LORE reports: `gaselements`, `sra` ·
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+Gas is monitored mainly for drilling safety. Pyrolysis heats a sample to estimate how much hydrocarbon it holds or could generate.
+
+## How it was collected
+
+**Headspace gas.** About 5 cm³ of sediment is sealed in a vial, heated (70 °C for 30 minutes) and the gas analyzed for methane, ethane, ethylene and propane. Void gas is sampled when present.
+
+**Source rock.** Roughly 100 mg of sample is heated on a programmed ramp. Hydrogen index = S2 × 100 / TOC; oxygen index = S3 × 100 / TOC.
+
+## What typical values look like
+
+Methane varies from a few ppmv to many thousands. The ratio of methane to ethane is used to help judge whether gas is biological or thermogenic: high ratios point to biological sources.
+
+## Quality and caveats
+
+::: {.callout-warning title="Headspace values are not in situ concentrations"}
+Much gas escapes during recovery and handling. Use them as relative or minimum values.
+:::
+
+::: {.callout-warning title="Low organic carbon makes indices unreliable"}
+With little organic matter, Tmax, hydrogen index and oxygen index can be misleading.
+:::
+
+::: {.callout-note title="Wet vials"}
+Excess water can shift chromatograph peak times; peak windows should be checked.
+:::
+
+Quality control used: gas standards for the chromatograph; blank and reference standard for pyrolysis.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["gaselements", "sra"]  // confirm identifiers in LORE
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources

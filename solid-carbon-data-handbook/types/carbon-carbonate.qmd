@@ -1,0 +1,51 @@
+# Carbonate, Carbon and Nitrogen {#sec-carbonate}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: inorganic carbon, CaCO~3~, total carbon, total organic carbon, total nitrogen (wt%)
+Instruments: coulometer; CHNS elemental analyzer
+Spacing: discrete samples
+LORE reports: `carbonates`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+These tell you how much of the sample is carbonate and how much organic matter it holds.
+
+## How it was collected
+
+About 10 to 15 mg of dried powder is reacted with 2 M HCl and the released CO~2~ is measured by coulometry. Total carbon and nitrogen are measured by combustion.
+
+CaCO~3~ = inorganic carbon × 8.33. Organic carbon = total carbon − inorganic carbon.
+
+## What typical values look like
+
+CaCO~3~ ranges from near 0% in deep-sea clay to over 90% in carbonate ooze. Organic carbon is often below 1% in open-ocean sediment and much higher in organic-rich layers.
+
+## Quality and caveats
+
+::: {.callout-warning title="All carbonate is treated as calcite"}
+No correction is made for other carbonate minerals. Pure dolomite is overestimated by about 8%,
+and slowly dissolving siderite may be poorly captured.
+:::
+
+::: {.callout-warning title="Organic carbon by difference is uncertain when small"}
+In carbonate-rich samples, subtracting two large numbers can give noisy or even negative values.
+:::
+
+Quality control used: pure CaCO~3~ and reference-material standards, typically every 10 samples.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["carbonates"]
+```
+
+{{< include ../_links.qmd >}}
+
+# Sources

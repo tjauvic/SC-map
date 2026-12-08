@@ -1,0 +1,45 @@
+# Formation Temperature {#sec-temperature}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: in situ sediment temperatures (degress celsius)
+Istruments: APCT-3 (in the APC coring shoe), SET2 probe
+Spacing: a few depths per site
+LORE reports: `dhtemp`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+A sensor is pushed into the sediment ahead of or during coring. Temperature at several depths give the geothermal gradient and, in combimantion with thermal conductivity, heat flow.
+
+## How it was collected
+
+The APCT-3 pauses near the seafloor, penetrates the formation with the core barrel and records once per second. Penetration causes frictional heating, so the formation temperature is extraploated from the cooling curve with a model fit. SET2 is used in sediment that is typically too stiff for APC coring.
+
+## What typical values look like
+
+Gradients of roughly 20 to 80 degrees celsius are common, but ridges and hydrothermal sites can be much higher.
+
+## Quality and caveats
+::: {.callout-warning title="Reported temperature is a model fit"}
+Movement of the tool or poor penetration gives bad curves. Check the processed values and quality notes in the expedition report, not only the raw record.
+:::
+
+::: {.callout-note title="Processed results may not be in LORE"}
+Important to check specific expedition to ensure if the reported reuslts have been proccessed and fit to a model or are the raw measurments.
+:::
+
+Quality control: sensor calibaration and pause near the mudline as reference.
+
+```{ojs}
+//| echo: false
+report_names = ["dhtemp"]  // confirm identifier in LORE
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources

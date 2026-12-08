@@ -1,0 +1,53 @@
+# Sediment Strength (#sec-strength)
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {.quick-facts}
+Measures: undrained shear strength and compressive strength (kPa)
+Instruments: automated vane shear (AVS), Torvane, pocket penetrometer
+Spacing: discrete points in the working half
+LORE reports: `avs`, `torvane`, `pen`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+These tests show how stiff sediment is. Quantifies how much force it takes to twist a small vane or push a probe into it.
+
+## How it was collected
+
+**Vane Shear.** A four-bladed vane is inserted and rotated until the sediment fails.
+
+**Torvane.** A hand-held rotatry device is applied to the surface.
+
+**Penetrometer.** A spring-loaded probe is pushed a fixed distance (6.4 mm) into the working half (compressive strenght is about twice the undrained shear strength).
+
+## What typical values look like
+Rule-of-thumb: near seafloor mud a few to about 20 kPa, increasing with burial to over 100 kPa.
+
+## Quality and caveats
+
+::: {.callout-warning title="Only valid in cohesive, saturated sediment"}
+Sand and silt layers give unreliable results.
+:::
+
+::: {.callout-warning title="Upper limits"}
+Stiff sediment cracks rather than shears. Limits quoted vary: vane data above roughly 100 to
+150 kPa should be treated with caution or are not reported.
+:::
+
+Quality control used: instrument-specific calibration; check each expedition for vane size,
+rotation rate and penetrometer foot.
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["avs", "torvane", "pen"]  // confirm identifiers in LORE
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources

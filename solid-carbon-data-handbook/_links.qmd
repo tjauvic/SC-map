@@ -1,0 +1,17 @@
+```{ojs}
+//| echo: false
+links = FileAttachment("/data/links.csv").csv()
+cov = FileAttachment("/data/coverage.csv").csv({typed: true})
+linkMap = new Map(links.map(d => [d.hole_spec + "|" + d.report_name, d.url]))
+rows = cov
+    .filter(d => report_names.includes(d.report_name) && d.n_records > 0)
+    .map(d => ({hole: d.hole, report: d.report_name, records: d.n_records,
+                url: linkMap.get(d.hole + "|" + d.report_name)}))
+Inputs.table(rows, {
+    columns: ["hole", "report", "records", "url"],
+    header: {hole: "Hole", report: "LORE report", records: "Records in LORE", url: "Link"},
+    format: {url: d => d ? html`<a href="${d}" target="_blank">Open in LORE</a>`
+                    : "link not generated"},
+sort: "hole"
+})
+```

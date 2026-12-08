@@ -1,0 +1,50 @@
+# Gamma Ray Attenuation Bulk Density {#sec-gra}
+
+::: {.badge-unverified}
+Compiled from IODP shipboard methods; awaiting expert review
+:::
+
+::: {quick-facts}
+Measures: wet bulk density (g/cm^3) from gamma-ray attenuation
+Instruments: densitometer on the WRMSL (Whole-Round Mulitsensor Logger)
+Spacing: commonly 2.5 cm, sometimes 1 cm; varies by expedition
+LORE reports: `gra`
+Holes with data: varies by expedition
+:::
+
+## In plain language
+
+A small radioactive source shines gamma rays through the core. Denser material blocks more of them. Gives a quick non-destructive measure of desity that helps identify changes in lithology, compaction, and porosity.
+
+## How it was collected
+
+Whole-round sections pass between a Cs 137 source and a detector. The instrument is calibrated with aluminum pieces of different diameters in water-filled liners.
+
+## What typical values look like
+
+Soft, water-rich muds or clay about 1.3 to 1.8 g/cm^3. Compacted sediment and sedimentary rock aobut 1.8 to 2.4 g/cm^3; fresh basalt about 2.7 to 3.0 g/cm^3.
+
+## Quality and caveats
+
+::: {.callout-warning title="Underfilled liners read low"}
+The calcualtion assumes the liner is full. Rotary (RCB, XCB) cores which are often narrower than the liner or are broken into pieces, underestimate density. Similarly if the material is cracked or has voids.
+:::
+
+::: {.callout-warning title="Assumes common mineral chemistry"}
+Method assumes that most minerals attenuate gamma rays about as almuminium does. Metal-rich materials or intervals can be biased.
+:::
+
+::: {.callout-warning title="Check against discrete samples"}
+Moisture and density (`mad`) smaples give an independent bulk density. Compare the two before using GRA values as the index property measurements are generally more reliable.
+:::
+
+## Get the data for your holes
+
+```{ojs}
+//| echo: false
+report_names = ["gra"]
+```
+
+{{< include ../_links.qmd >}}
+
+## Sources
