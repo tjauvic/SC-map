@@ -1,4 +1,34 @@
 # Data Citation and Licensing
-::: {.callout-note title="Stub"}
-How to cite data, generate dois, give proper credit.
+
+::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
+
+When using LORE data, cite **both** the specific LORE request and the expedition or leg report for the hole. LORE request URLs have no DOI: keep the complete URL and your access date. Use the expedition report DOI below for a persistent publication citation.
+
+IODP asks researchers to acknowledge data use with this wording:
+
+> This research used samples and/or data provided by the International Ocean Discovery Program (IODP). Funding for this research was provided by [funding source].
+
+For older material, retain the program name used in its publication (ODP, Integrated Ocean Drilling Program, or International Ocean Discovery Program). See [IODP publication guidance](https://www.iodp.org/resources/about-publications).
+
+## Expedition and leg reports
+
+Use the report for the expedition or leg shown in your hole ID. Cite a site chapter instead when your work relies on that chapter specifically.
+
+| Holes | Report citation and DOI |
+|---|---|
+| 146-889A–D, 146-891B, 146-892D | Ocean Drilling Program. (1994). *Proceedings of the Ocean Drilling Program, Initial Reports, 146 (Part 1).* DOI: [10.2973/odp.proc.ir.146-1.1994](https://doi.org/10.2973/odp.proc.ir.146-1.1994) |
+| 168-1026A–C, 168-1027A–C | Ocean Drilling Program. (1997). *Proceedings of the Ocean Drilling Program, Initial Reports, 168.* DOI: [10.2973/odp.proc.ir.168.1997](https://doi.org/10.2973/odp.proc.ir.168.1997) |
+| 301-U1301A–D | Fisher, A. T., Urabe, T., Klaus, A., and the Expedition 301 Scientists. (2005). *Juan de Fuca Hydrogeology.* Proceedings of the Integrated Ocean Drilling Program, 301. DOI: [10.2204/iodp.proc.301.2005](https://doi.org/10.2204/iodp.proc.301.2005) |
+| 311-U1327A–E | Riedel, M., Collett, T. S., Malone, M. J., and the Expedition 311 Scientists. (2006). *Cascadia Margin Gas Hydrates.* Proceedings of the Integrated Ocean Drilling Program, 311. DOI: [10.2204/iodp.proc.311.2006](https://doi.org/10.2204/iodp.proc.311.2006) |
+| 327-U1362A–B | Fisher, A. T., Tsuji, T., Petronotis, K., and the Expedition 327 Scientists. (2011). *Juan de Fuca Ridge-Flank Hydrogeology.* Proceedings of the Integrated Ocean Drilling Program, 327. DOI: [10.2204/iodp.proc.327.2011](https://doi.org/10.2204/iodp.proc.327.2011) |
+| 328-U1364A | Davis, E. E., Malone, M. J., and the Expedition 328 Scientists and Engineers. (2010). *Expedition 328 Preliminary Report: Cascadia subduction zone ACORK observatory.* DOI: [10.2204/iodp.pr.328.2010](https://doi.org/10.2204/iodp.pr.328.2010) |
+
+## Cite a LORE request
+
+Include the report code, hole, full request URL, and date accessed. Add the matching expedition/leg report citation above:
+
+> International Ocean Discovery Program. ([year]). LORE [report code] data for Hole [hole]. Retrieved [date] from [full request URL].
+
+Example: [LORE GRA data for Hole 327-U1362A](https://web.iodp.tamu.edu/LORE/?reportName=gra&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20(%27327%27)%22,%22x_site%20in%20(%27U1362%27)%22,%22x_hole%20in%20(%27A%27)%22%5D&postretrieve=%7B%22scale_id%22:%2211331%22%7D) (replace the example with your own access date).
+
 :::

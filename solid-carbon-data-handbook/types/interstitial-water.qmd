@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: pore-water salinity, alkalinity, pH, major, minor and nutrient species
-Instruments: titrator, ion chromatogrph (IC), ICP-AES, spectrophotometer
-Spacing: discrete whole rounds, usually at wider spacing with depth
-LORE reports: `iw`
-Holes with data: varies by expedtion
+**Measures:** pore-water salinity, alkalinity, pH, major, minor and nutrient species<br>
+**Instruments:** titrator, ion chromatogrph (IC), ICP-AES, spectrophotometer<br>
+**Spacing:** discrete whole rounds, usually at wider spacing with depth<br>
+**LORE reports:** `iw`<br>
+**Holes with data:** varies by expedtion
 :::
 
 ## In plain language
@@ -48,5 +48,7 @@ report_names = ["iw"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

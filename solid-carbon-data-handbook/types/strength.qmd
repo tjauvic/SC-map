@@ -1,15 +1,15 @@
-# Sediment Strength (#sec-strength)
+# Sediment Strength {#sec-strength}
 
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: undrained shear strength and compressive strength (kPa)
-Instruments: automated vane shear (AVS), Torvane, pocket penetrometer
-Spacing: discrete points in the working half
-LORE reports: `avs`, `torvane`, `pen`
-Holes with data: varies by expedition
+**Measures:** undrained shear strength and compressive strength (kPa)<br>
+**Instruments:** automated vane shear (AVS), Torvane, pocket penetrometer<br>
+**Spacing:** discrete points in the working half<br>
+**LORE reports:** `avs`, `torvane`, `pen`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -49,5 +49,7 @@ report_names = ["avs", "torvane", "pen"]  // confirm identifiers in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

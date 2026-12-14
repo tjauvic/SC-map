@@ -1,0 +1,47 @@
+{
+  "source": "Official ODP/IODP expedition publications",
+  "expeditions": {
+    "146": {
+      "title": "Explanatory Notes",
+      "link": {
+        "text": "Chapter PDF",
+        "url": "https://www-odp.tamu.edu/publications/146_1_IR/VOLUME/CHAPTERS/ir146pt1_02.pdf"
+      }
+    },
+    "168": {
+      "title": "Methods",
+      "link": {
+        "text": "Chapter PDF",
+        "url": "https://www-odp.tamu.edu/publications/168_IR/03_CHAP.PDF"
+      }
+    },
+    "301": {
+      "title": "Methods",
+      "link": {
+        "text": "Methods chapter",
+        "url": "https://publications.iodp.org/proceedings/301/105/105_.htm"
+      }
+    },
+    "311": {
+      "title": "Methods",
+      "link": {
+        "text": "Methods chapter",
+        "url": "https://publications.iodp.org/proceedings/311/102/102_.htm"
+      }
+    },
+    "327": {
+      "title": "Methods",
+      "link": {
+        "text": "Methods chapter",
+        "url": "https://publications.iodp.org/proceedings/327/102/102_.htm"
+      }
+    },
+    "328": {
+      "title": "Preliminary Report (no dedicated methods chapter)",
+      "link": {
+        "text": "Official report",
+        "url": "https://publications.iodp.org/preliminary_report/328/"
+      }
+    }
+  }
+}

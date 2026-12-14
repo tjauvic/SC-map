@@ -4,12 +4,12 @@
 Compiled from IODP shipboard methods; awaiting expert review
 :::
 
-::: {quick-facts}
-Measures: wet bulk density (g/cm^3) from gamma-ray attenuation
-Instruments: densitometer on the WRMSL (Whole-Round Mulitsensor Logger)
-Spacing: commonly 2.5 cm, sometimes 1 cm; varies by expedition
-LORE reports: `gra`
-Holes with data: varies by expedition
+::: {.quick-facts}
+**Measures:** wet bulk density (g/cm^3) from gamma-ray attenuation<br>
+**Instruments:** densitometer on the WRMSL (Whole-Round Mulitsensor Logger)<br>
+**Spacing:** commonly 2.5 cm, sometimes 1 cm; varies by expedition<br>
+**LORE reports:** `gra`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -46,5 +46,7 @@ report_names = ["gra"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

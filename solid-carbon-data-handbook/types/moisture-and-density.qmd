@@ -5,11 +5,11 @@ Compiled from IODP shipboard methodsl; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: wet and dry bulk density, grain density, porosity, water content, void ratio ·
-Instruments: balance system, drying oven, helium pycnometer (measures density) ·
-Spacing: discrete samples, often one or two per core ·
-LORE reports: `mad` ·
-Holes with data: varies by expeditio ·
+**Measures:** wet and dry bulk density, grain density, porosity, water content, void ratio ·<br>
+**Instruments:** balance system, drying oven, helium pycnometer (measures density) ·<br>
+**Spacing:** discrete samples, often one or two per core ·<br>
+**LORE reports:** `mad` ·<br>
+**Holes with data:** varies by expeditio ·
 :::
 
 ## In plain language
@@ -47,5 +47,6 @@ report_names = ["mad"]  // confirm identifier in LORE
 
 {{< include ../_links.qmd >}}
 
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

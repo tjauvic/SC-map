@@ -1,0 +1,49 @@
+## LORE report descriptions
+
+These descriptions and field definitions are transcribed from LORE's “About this report” information supplied with the handbook. They describe the LORE report, not necessarily every expedition's methods or data availability. Check the linked report and expedition publications before interpreting measurements.
+
+```{ojs}
+//| echo: false
+loreDescriptionData = FileAttachment("/data/lore-report-descriptions.json").json()
+loreReports = loreDescriptionData.reports
+loreDetails = report_names.filter(name => loreReports[name]).map(name => ({
+    name,
+    report: loreReports[name]
+}))
+undocumentedLoreReports = report_names.filter(name => !loreReports[name])
+coverage = FileAttachment("/data/coverage.csv").csv({typed: true})
+holesOfInterest = new Set([
+    "327-U1362A", "327-U1362B",
+    "168-1026A", "168-1026B", "168-1026C",
+    "168-1027A", "168-1027B", "168-1027C",
+    "301-U1301A", "301-U1301B", "301-U1301C", "301-U1301D",
+    "328-U1364A",
+    "146-889A", "146-889B", "146-889C", "146-889D",
+    "311-U1327A", "311-U1327B", "311-U1327C", "311-U1327D", "311-U1327E",
+    "146-891B", "146-892D"
+])
+expeditionMethodsData = FileAttachment("/data/expedition-methods.json").json()
+expeditionMethods = expeditionMethodsData.expeditions
+
+methodsForReport = reportName => {
+    const holesByExpedition = new Map()
+    for (const row of coverage) {
+        if (row.report_name !== reportName || row.n_records <= 0 || !holesOfInterest.has(row.hole)) continue
+        const expedition = row.hole.split("-")[0]
+        if (!expeditionMethods[expedition]) continue
+        if (!holesByExpedition.has(expedition)) holesByExpedition.set(expedition, new Set())
+        holesByExpedition.get(expedition).add(row.hole)
+    }
+    return Array.from(holesByExpedition, ([expedition, holes]) => ({
+        expedition,
+        holes: Array.from(holes).sort(),
+        ...expeditionMethods[expedition]
+    }))
+}
+
+renderLoreReport = (report, reportName) => {
+    const methods = methodsForReport(reportName)
+    return html`<section class="lore-report-description"><h3>${report.title}</h3>${report.description.map(paragraph => html`<p>${paragraph}</p>`)}${report.references.length ? html`<p><strong>References listed in LORE:</strong> ${report.references.map((reference, index) => html`${index ? "; " : ""}${reference.url ? html`<a href=${reference.url}>${reference.text}</a>` : reference.text}`)}</p>` : ""}${methods.length ? html`<div class="expedition-methods"><strong>Expedition methods for holes with data:</strong><ul>${methods.map(method => html`<li>Expedition ${method.expedition} — ${method.holes.join(", ")}: <a href=${method.link.url}>${method.link.text}</a></li>`)}</ul></div>` : ""}<details><summary>Field definitions (${report.definitions.length})</summary><table class="table"><thead><tr><th>Field</th><th>LORE definition</th></tr></thead><tbody>${report.definitions.map(field => html`<tr><th scope="row">${field.name}</th><td>${field.description}</td></tr>`)}</tbody></table></details></section>`
+}
+html`${loreDetails.map(({name, report}) => renderLoreReport(report, name))}${undocumentedLoreReports.length ? html`<p><em>No description for these report codes was included in the supplied LORE text: ${undocumentedLoreReports.join(", ")}.</em></p>` : ""}`
+```

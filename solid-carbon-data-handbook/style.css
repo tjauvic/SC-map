@@ -8,8 +8,30 @@ h1, h2, h3, h4, h5, h6 {
   font-family: "Outfit", "Inter", sans-serif;
 }
 
-.quick-facts { border:1px solid #4797a8; border-radius:8px;
-padding:.75rem 1rem; background:#eef4f0; }
+.quick-facts {
+  border: 1px solid #4797a8;
+  border-radius: 8px;
+  padding: .75rem 1rem;
+  background: #eef4f0;
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.quick-facts strong {
+  font-weight: 700;
+}
+
+.quick-facts p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media print {
+  body:has(.quick-facts) #title-block-header {
+    break-before: page;
+    page-break-before: always;
+  }
+}
 
 .badge-unverified { background:#f8ecb8; border:1px solid #daaa00;
 padding:.1rem .5rem; border-radius:6px; font-size:.8rem; }

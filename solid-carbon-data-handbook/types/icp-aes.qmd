@@ -1,11 +1,11 @@
 # ICP-AES Solid Geochemistry {#sec-icpaes}
 
 ::: {.quick-facts}
-Measures: major element oxides (wt%) and selected trace elements (ppm)
-Instruments: inductively coupled plasma atomic emission spectrometer
-Spacing: discrete samples
-LORE reports: `icpaes`
-Holes with data: varies by expedition
+**Measures:** major element oxides (wt%) and selected trace elements (ppm)<br>
+**Instruments:** inductively coupled plasma atomic emission spectrometer<br>
+**Spacing:** discrete samples<br>
+**LORE reports:** `icpaes`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -43,5 +43,7 @@ report_names = ["icpaes"]  // confirm identifier in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Source

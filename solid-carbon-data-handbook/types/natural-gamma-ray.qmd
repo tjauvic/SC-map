@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: gamma rays emitted naturally by the core (counts per second)
-Instruments: Natural Gamma Radiation Logger (NGRL), whole-round
-Spacing: typically 10 cm
-LORE reports: `ngr`
-Holes with data: varies by expedition
+**Measures:** gamma rays emitted naturally by the core (counts per second)<br>
+**Instruments:** Natural Gamma Radiation Logger (NGRL), whole-round<br>
+**Spacing:** typically 10 cm<br>
+**LORE reports:** `ngr`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -46,5 +46,7 @@ report_names = ["ngr"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: reflected light spectrum, summarized as L\*, a\*, b\* ·
-Instruments: spectrophotometer on the SHMSL (split archive half) ·
-Spacing: commonly 2 cm; varies by expedition ·
-LORE reports: `rsc` ·
-Holes with data: varies by expedition
+**Measures:** reflected light spectrum, summarized as L\*, a\*, b\* ·<br>
+**Instruments:** spectrophotometer on the SHMSL (split archive half) ·<br>
+**Spacing:** commonly 2 cm; varies by expedition ·<br>
+**LORE reports:** `rsc` ·<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -44,3 +44,5 @@ report_names = ["rsc"]  // confirm identifier in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}

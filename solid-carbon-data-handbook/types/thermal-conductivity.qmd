@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: how readily material conducts heat, W/(m·K)
-Instruments: TeKa TK04, needle probe (soft) or half-space puck (hard)
-Spacing: often about one per core, sometimes only in one hole per site
-LORE reports: `tcon`
-Holes with data: varies by expedition
+**Measures:** how readily material conducts heat, W/(m·K)<br>
+**Instruments:** TeKa TK04, needle probe (soft) or half-space puck (hard)<br>
+**Spacing:** often about one per core, sometimes only in one hole per site<br>
+**LORE reports:** `tcon`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -43,5 +43,7 @@ report_names = ["tcon"]  // confirm identifier in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

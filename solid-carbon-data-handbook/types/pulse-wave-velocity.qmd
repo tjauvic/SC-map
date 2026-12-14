@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: compressional wave speed (m/s)
-Instruments: P-wave logger on the WRMSL; caliper and bayonet probes on split cores and discrete samples
-Spacing: logger commonly 2.5 cm; caliper and bayonet at selected points
-LORE reports: `pwl` (logger), `pwc` (caliper), `pwb` (bayonet)
-Holes with data: varies by expedition
+**Measures:** compressional wave speed (m/s)<br>
+**Instruments:** P-wave logger on the WRMSL; caliper and bayonet probes on split cores and discrete samples<br>
+**Spacing:** logger commonly 2.5 cm; caliper and bayonet at selected points<br>
+**LORE reports:** `pwl` (logger), `pwc` (caliper), `pwb` (bayonet)<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -47,5 +47,7 @@ report_names = ["pwl", "pwc", "pwb"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

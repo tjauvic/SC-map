@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: light hydrocarbon gases (ppmv); pyrolysis S1, S2, S3, Tmax ·
-Instruments: gas chromatograph; source rock pyrolysis analyzer ·
-Spacing: headspace gas routinely in sediment; pyrolysis on selected samples ·
-LORE reports: `gaselements`, `sra` ·
-Holes with data: varies by expedition
+**Measures:** light hydrocarbon gases (ppmv); pyrolysis S1, S2, S3, Tmax ·<br>
+**Instruments:** gas chromatograph; source rock pyrolysis analyzer ·<br>
+**Spacing:** headspace gas routinely in sediment; pyrolysis on selected samples ·<br>
+**LORE reports:** `gaselements`, `sra` ·<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -50,5 +50,7 @@ report_names = ["gaselements", "sra"]  // confirm identifiers in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

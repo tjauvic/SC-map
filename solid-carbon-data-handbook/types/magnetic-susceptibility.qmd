@@ -5,9 +5,9 @@ Sourced from Proc. IODP 327; awaiting expert review
 :::
 
 ::: {.quick-facts}
-**Measures:** how strongly a material becomes magnetized in an applied field (dimensionless) ·
-**Instruments:** WRMSL loop sensor (whole-round) and SHMSL point sensor (split archive half) ·
-**Spacing (Exp 327 hard rock):** 1 cm · **LORE reports:** `ms` (whole-round), `mspoint` (point) ·
+**Measures:** how strongly a material becomes magnetized in an applied field (dimensionless) ·<br>
+**Instruments:** WRMSL loop sensor (whole-round) and SHMSL point sensor (split archive half) ·<br>
+**Spacing (Exp 327 hard rock):** 1 cm · **LORE reports:** `ms` (whole-round), `mspoint` (point) ·<br>
 **Holes with data:** 327-U1362A
 :::
 
@@ -66,7 +66,10 @@ the coil was calibrated against a magnetite-epoxy standard to about +/-5%.
 //| echo: false
 report_names = ["ms", "mspoint"]
 ```
+
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources
 Expedition 327 Scientists (2011), Methods and Site U1362 (Physical properties); Blum (1997).

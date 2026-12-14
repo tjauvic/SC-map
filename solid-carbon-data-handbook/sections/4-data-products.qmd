@@ -15,7 +15,7 @@ A data product here is one kind of measurement on core, held in LORE as a named 
 |---|---|---|---|
 | [Carbonate, carbon and nitrogen](../types/carbon-carbonate.qmd) | `carbonates` | varies by expedition | awaiting expert review |
 | [Color reflectance](../types/color-reflectance.qmd) | `rsc` | varies by expedition | awaiting expert review |
-| [Core images and RGB](../types/core-imaging.qmd) | `lsimg`, `rgb` | varies by expedition | awaiting expert review |
+| [Core images and RGB](../types/core-imaging.qmd) | `corephoto`, `lsimg`, `rgb` | varies by expedition | awaiting expert review |
 | [Formation temperature](../types/downhole-temperature.qmd) | `dhtemp` | varies by expedition | awaiting expert review |
 | [Gas safety and source rock analysis](../types/gas.qmd) | `gaselements`, `sra` | varies by expedition | awaiting expert review |
 | [Gamma ray attenuation bulk density](../types/gamma-ray-attenuation.qmd) | `gra` | 327-U1362A | awaiting expert review |

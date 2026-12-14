@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: remanent magnetization direction (declination, inclination) and intensity
-Instruments: superconducting rock magnetometer (SRM); spinner magnetometer for discrete samples
-Spacing: continuous along archive halves; discrete cubes at selected depths
-LORE reports: `srmsection`, `srmdiscrete`
-Holes with data: varies by expedition
+**Measures:** remanent magnetization direction (declination, inclination) and intensity<br>
+**Instruments:** superconducting rock magnetometer (SRM); spinner magnetometer for discrete samples<br>
+**Spacing:** continuous along archive halves; discrete cubes at selected depths<br>
+**LORE reports:** `srmsection`, `srmdiscrete`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -50,5 +50,7 @@ report_names = ["srmsection", "srmdiscrete"]  // confirm "srmdiscrete" in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources

@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: inorganic carbon, CaCO~3~, total carbon, total organic carbon, total nitrogen (wt%)
-Instruments: coulometer; CHNS elemental analyzer
-Spacing: discrete samples
-LORE reports: `carbonates`
-Holes with data: varies by expedition
+**Measures:** inorganic carbon, CaCO~3~, total carbon, total organic carbon, total nitrogen (wt%)<br>
+**Instruments:** coulometer; CHNS elemental analyzer<br>
+**Spacing:** discrete samples<br>
+**LORE reports:** `carbonates`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -47,5 +47,7 @@ report_names = ["carbonates"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 # Sources

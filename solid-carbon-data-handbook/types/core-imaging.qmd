@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: high-resolution photographs and red, green, blue pixel values
-Instruments: Section Half Imaging Logger (SHIL), linescan camera
-Resolution: roughly 10 to 20 lines per mm, depending on expedition
-LORE reports: `lsimg` (images), `rgb` (color channels)
-Holes with data: varies by expedition
+**Measures:** high-resolution photographs and red, green, blue pixel values<br>
+**Instruments:** Section Half Imaging Logger (SHIL), linescan camera<br>
+**Resolution:** roughly 10 to 20 lines per mm, depending on expedition<br>
+**LORE reports:** `corephoto` (core composites), `lsimg` (section images), `rgb` (color channels)<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -44,7 +44,9 @@ Quality control used: camera and lighting calibration according to shipboard pro
 
 ```{ojs}
 //| echo: false
-report_names = ["lsimg", "rgb"]  // confirm "rgb" in LORE
+report_names = ["corephoto", "lsimg", "rgb"]
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}

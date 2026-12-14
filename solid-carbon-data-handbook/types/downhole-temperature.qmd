@@ -5,11 +5,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 :::
 
 ::: {.quick-facts}
-Measures: in situ sediment temperatures (degress celsius)
-Istruments: APCT-3 (in the APC coring shoe), SET2 probe
-Spacing: a few depths per site
-LORE reports: `dhtemp`
-Holes with data: varies by expedition
+**Measures:** in situ sediment temperatures (degress celsius)<br>
+**Istruments:** APCT-3 (in the APC coring shoe), SET2 probe<br>
+**Spacing:** a few depths per site<br>
+**LORE reports:** `dhtemp`<br>
+**Holes with data:** varies by expedition
 :::
 
 ## In plain language
@@ -41,5 +41,7 @@ report_names = ["dhtemp"]  // confirm identifier in LORE
 ```
 
 {{< include ../_links.qmd >}}
+
+{{< include ../_lore-report-details.qmd >}}
 
 ## Sources
