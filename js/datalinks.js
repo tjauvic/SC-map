@@ -11,17 +11,17 @@ const DATA_LINKS = {
         corePhotoImages: "https://web.iodp.tamu.edu/LORE/?reportName=ex-corephoto&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         coreSections: "https://web.iodp.tamu.edu/LORE/?reportName=ex-lsimg&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         magSusceptibility: "https://web.iodp.tamu.edu/LORE/?reportName=kappa&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
-        magRemanence: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=srmsection&action=show&filters=%255B%2522x_expedition%20in%20('327')%2522,%2522x_site%20in%20('U1362')%2522,%2522x_hole%20in%20('A')%2522%255D",
+        magRemanence: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=srmsection&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         xRay: "https://web.iodp.tamu.edu/LORE/?reportName=ex-xrd&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         gammaRay: "https://web.iodp.tamu.edu/LORE/?reportName=ex-ngr&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         bulkDensity: "https://web.iodp.tamu.edu/LORE/?reportName=ex-gra&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         moistureDensity: "https://web.iodp.tamu.edu/LORE/?reportName=ex-mad&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         pWaveVelocity: "https://web.iodp.tamu.edu/LORE/?reportName=ex-pwl&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         thermalConductivity: "https://web.iodp.tamu.edu/LORE/?reportName=ex-tcon&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
-        icpAesSolids: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=icpaes&action=show&filters=%255B%2522x_expedition%20in%20('327')%2522,%2522x_site%20in%20('U1362')%2522,%2522x_hole%20in%20('A')%2522%255D",
+        icpAesSolids: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=icpaes&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         reflectanceSpectroscopy: "https://web.iodp.tamu.edu/LORE/?reportName=ex-rsc&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         photomicrographs: "https://web.iodp.tamu.edu/LORE/?reportName=ex-microimg&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
-        pieceLog: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=piecelog&action=show&filters=%255B%2522x_expedition%20in%20('327')%2522,%2522x_site%20in%20('U1362')%2522,%2522x_hole%20in%20('A')%2522%255D",
+        pieceLog: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=piecelog&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D",
         corelog: "https://web.iodp.tamu.edu/LORE/?reportName=ex-samples&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('A')%22%5D&postretrieve=%7B%7D"
     }
 ,
@@ -29,7 +29,7 @@ const DATA_LINKS = {
         coringSummary: "https://web.iodp.tamu.edu/LORE/?reportName=coresum&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('B')%22%5D&postretrieve=%7B%7D",
         corePhotoImages: "https://web.iodp.tamu.edu/LORE/?reportName=ex-corephoto&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('B')%22%5D&postretrieve=%7B%7D",
         coreSections: "https://web.iodp.tamu.edu/LORE/?reportName=ex-lsimg&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('B')%22%5D&postretrieve=%7B%7D",
-        pieceLog: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=piecelog&action=show&filters=%255B%2522x_expedition%20in%20('327')%2522,%2522x_site%20in%20('U1362')%2522,%2522x_hole%20in%20('B')%2522%255D",
+        pieceLog: "https://web.iodp.tamu.edu/LORE/?appl=LORE&reportName=piecelog&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('B')%22%5D&postretrieve=%7B%7D",
         corelog: "https://web.iodp.tamu.edu/LORE/?reportName=ex-samples&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20('327')%22,%22x_site%20in%20('U1362')%22,%22x_hole%20in%20('B')%22%5D&postretrieve=%7B%7D"
     }
 ,
