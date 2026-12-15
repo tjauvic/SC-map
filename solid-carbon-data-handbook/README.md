@@ -4,9 +4,9 @@ Static site for discovering and accessing ODP/IODP core data and other research 
 
 ## Pages
 1. Introduction (`index.qmd`)
-2. What's New (`pages/2-whats-new.qmd`)
+2. What's New (`sections/2-whats-new.qmd`)
 3. Data Exploration Map
-4. Data Products (overview in `pages/`, product pages in `types/`)
+4. Data Products (overview in `sections/`, product pages in `types/`)
 5. Data Access
 6. Data Quality & QA/QC
 7. Data Citation & Licensing
@@ -17,7 +17,7 @@ Static site for discovering and accessing ODP/IODP core data and other research 
 ## Build Locally
 1. Install Quarto (quarto.org)
 2. Clone the GitHub repository
-3. Run `quarto preveiw` (live reload) or `quarto render` (output goes to `docs/`).
+3. Run `quarto preview` (live reload) or `quarto render` (output goes to `docs/`).
 
 ## Disclaimer
 The work presented here is of an incomplete nature. Therefore any and all information should be treated with caution.

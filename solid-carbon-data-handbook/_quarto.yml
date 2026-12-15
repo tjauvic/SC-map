@@ -48,6 +48,8 @@ book:
 format:
   html:
     page-layout: full
+    grid:
+      body-width: 2400px
     theme: cosmo
     smooth-scroll: true
     toc: true
