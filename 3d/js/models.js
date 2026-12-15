@@ -34,7 +34,7 @@ const seafloorModels = {
         seaY: 1498.2, vScale: 5, minDimSpan: 500, defaultView: "overview",
         badge: "5× vertical exaggeration",
         note: "This model is exaggerated: terrain relief, layer thicknesses and Corks are drawn with a 5X " +
-              "verictal exaggeration. Horizontal distances remain consistent however, CORKs are not drawn to scale.",
+              "vertical exaggeration. Horizontal distances remain consistent however, CORKs are not drawn to scale.",
         views: {
             // Framed on the sediment and basement layers (the first thing to zoom in on), with the water column
             // above them cropped; the target is the middle of the footprint, half way down the layers

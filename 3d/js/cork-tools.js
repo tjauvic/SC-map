@@ -24,7 +24,7 @@ const CORK_TOOLS = [
         where: "Top of the tower",
         pos: [0, 38.04, 0.3],
         normal: [0, 0, 1],
-        image: "https://lh3.googleusercontent.com/d/1OnOqrGZ1r1FviOdq9gf-75dIG0tcml_k",
+        image: "tools/cork-wellhead.jpg",
         imageNote: "ONC photo of a CORK (not necessarily this one)",
         purpose: "A CORK seals the top of a drilled borehole so that pressure, temperature and fluid chemistry deep " +
                  "in the rock can be monitored.",
@@ -80,7 +80,7 @@ const CORK_TOOLS = [
         where: "About 10 m north-east of the CORK",
         pos: [5.6, 32.54, -8.3],
         normal: [0, 1, 0],
-        image: "https://lh3.googleusercontent.com/d/1XuMKjzgY68x2k-rIdU00fi211dUiWncf",
+        image: "tools/temporary-ctd.png",
         imageNote: "ONC photo of a Sea-Bird CTD",
         purpose: "Measures the temperature, salinity and dissolved oxygen of the water just above the seafloor.",
     },

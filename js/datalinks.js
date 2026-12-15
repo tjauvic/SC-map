@@ -1,6 +1,6 @@
 /* =========================================================
 DATA LINKS
-Generated from js/links.csv. URLs are kept in CSV-backed direct-link form.
+Direct links to borehole data.
 ========================================================= */
 
 const DATA_LINKS = {
