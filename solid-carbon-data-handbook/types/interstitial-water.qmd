@@ -1,5 +1,3 @@
-# Interstitial Water Chemistry {#sec-iw}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
@@ -12,19 +10,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 **Holes with data:** varies by expedtion
 :::
 
-## In plain language
+#### In plain language
 
 Water squeezed from sediment records chemical reactions, microbial activity and fluid flow below the seafloor.
 
-## How it was collected
-
-A short whole round (5 to 10 cm) is cut, its contaminated outer material is scraped off, and the res is sqeezed in a press. Water is filtered and salinity, alkalinity, and pH are measured first, with other analyses following.
-
-## What typical values look like
-
-Near the seafloor, values are close to seawater. Departures from this seawater baseline are the signal of interest.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Drilling-fluid contamination"}
 Seawater drawn into the core pulls values toward seawater. Be especially careful with disturbed or rotary cores.
@@ -40,15 +30,10 @@ Temperature and pressure changes and degassing can alter pH, alkalinity and diss
 
 Qulity control used: standards and replicate analyses.
 
-## Get the data for your holes
+#### Get the data for your holes
 
 ```{ojs}
 //| echo: false
-report_names = ["iw"]
+renderProductLinks(["iw"])
+renderLoreReports(["iw"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

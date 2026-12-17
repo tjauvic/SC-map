@@ -1,8 +1,7 @@
 ---
+title: Introduction
 body-classes: handbook-home
 ---
-
-# Introduction
 
 ## Solid Carbon Data Handbook
 *This handbook strives to be a one-stop shop for the Solid Carbon research community and those interested in exploring the data driving the research. Bringing together a variety of data products and metadata across multiple research organizations to facilitate data discovery and use.*
@@ -35,4 +34,3 @@ The solid carbon project is a trans-disciplinary research effort to improve our 
 
 ## Draft Status
 sections marked with "awaiting expert review" are drafted from the published expedtion methods and have not been checked by a specialist.
-

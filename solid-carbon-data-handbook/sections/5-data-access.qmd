@@ -1,4 +1,6 @@
-# Data Access
+---
+title: Data Access
+---
 ::: {.callout-note title="Stub"}
 Where and how to access each type of data
 :::
@@ -9,7 +11,7 @@ This page is about *how to get availble data*. For an understanding of the avail
 
 At the moment there are 2 ways of accesing the LORE data.
 
-First, following a link from the data-exploration page or from a data-products sub page will lead you to the LORE query request page for the data type. From this page you can copy and paste the output into an excel or google sheets document to get a local copy of the table.
+First, following a link from the data-exploration page or from a data-product section will lead you to the LORE query request page for the data type. From this page you can copy and paste the output into an excel or google sheets document to get a local copy of the table.
 
 Second, the results of most LORE queries for the 24 boreholes of interest have been archived in the solid carbon google drive. Download the file with the matching query and hole in its name. For example to find Moisture and Density data for hole 1362A, navigate or search directly for *327-U1362A Moisture and Density (MAD)* file.
 

@@ -1,0 +1,31 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Contains:** lists and details of affine and splice interval tables<br>
+**Purpose:** document depth shifts and intervals used in composite depth records<br>
+**LORE reports:** `affine`, `affinedetail`, `splice`, `splicedetail`
+:::
+
+#### In plain language
+
+An affine table records depth offsets used to align cores on a composite depth scale. A splice interval table identifies intervals selected for a composite record. List reports identify available tables; detail reports provide their contents.
+
+#### Quality and caveats
+
+::: {.callout-warning title="Depth scales are not interchangeable"}
+Check the scale and the specific table used before combining records. The details reports include depths computed from the current sample registry, as well as information from uploaded tables.
+:::
+
+::: {.callout-note title="A splice is a selection"}
+A splice combines chosen intervals; it is not a continuous record from a single hole. Retain the hole and core identifiers when interpreting it.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["affine", "affinedetail", "splice", "splicedetail"])
+renderLoreReports(["affine", "affinedetail", "splice", "splicedetail"])
+```

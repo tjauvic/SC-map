@@ -1,0 +1,31 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Contains:** photomicrographs, full-slide thin-section images and scanning electron microscope images<br>
+**Instruments:** microscopes, thin-section imaging system and scanning electron microscope<br>
+**LORE reports:** `microimg`, `tsimage`, `sem`
+:::
+
+#### In plain language
+
+These images show features at a smaller scale than core photographs. Photomicrographs show microscope views, thin-section images show an entire slide, and scanning electron microscope images provide views of selected samples at different settings.
+
+#### Quality and caveats
+
+::: {.callout-note title="Images are selected views"}
+An image represents the material and area selected for imaging, not necessarily the whole core. Check the sample identifier, scale and imaging conditions.
+:::
+
+::: {.callout-note title="Imaging methods differ"}
+Thin sections may be imaged under different polarized-light conditions, while electron microscope images have their own settings and accompanying metadata. Check these before comparing images.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["microimg", "tsimage", "sem"])
+renderLoreReports(["microimg", "tsimage", "sem"])
+```

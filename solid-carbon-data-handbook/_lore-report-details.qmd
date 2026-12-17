@@ -1,16 +1,8 @@
-## LORE report descriptions
-
-These descriptions and field definitions are transcribed from LORE's “About this report” information supplied with the handbook. They describe the LORE report, not necessarily every expedition's methods or data availability. Check the linked report and expedition publications before interpreting measurements.
-
 ```{ojs}
 //| echo: false
+//| output: false
 loreDescriptionData = FileAttachment("/data/lore-report-descriptions.json").json()
 loreReports = loreDescriptionData.reports
-loreDetails = report_names.filter(name => loreReports[name]).map(name => ({
-    name,
-    report: loreReports[name]
-}))
-undocumentedLoreReports = report_names.filter(name => !loreReports[name])
 coverage = FileAttachment("/data/coverage.csv").csv({typed: true})
 holesOfInterest = new Set([
     "327-U1362A", "327-U1362B",
@@ -25,10 +17,10 @@ holesOfInterest = new Set([
 expeditionMethodsData = FileAttachment("/data/expedition-methods.json").json()
 expeditionMethods = expeditionMethodsData.expeditions
 
-methodsForReport = reportName => {
+methodsForReport = reportNames => {
     const holesByExpedition = new Map()
     for (const row of coverage) {
-        if (row.report_name !== reportName || row.n_records <= 0 || !holesOfInterest.has(row.hole)) continue
+        if (!reportNames.includes(row.report_name) || row.error || row.n_records <= 0 || !holesOfInterest.has(row.hole)) continue
         const expedition = row.hole.split("-")[0]
         if (!expeditionMethods[expedition]) continue
         if (!holesByExpedition.has(expedition)) holesByExpedition.set(expedition, new Set())
@@ -42,8 +34,24 @@ methodsForReport = reportName => {
 }
 
 renderLoreReport = (report, reportName) => {
-    const methods = methodsForReport(reportName)
-    return html`<section class="lore-report-description"><h3>${report.title}</h3>${report.description.map(paragraph => html`<p>${paragraph}</p>`)}${report.references.length ? html`<p><strong>References listed in LORE:</strong> ${report.references.map((reference, index) => html`${index ? "; " : ""}${reference.url ? html`<a href=${reference.url}>${reference.text}</a>` : reference.text}`)}</p>` : ""}${methods.length ? html`<div class="expedition-methods"><strong>Expedition methods for holes with data:</strong><ul>${methods.map(method => html`<li>Expedition ${method.expedition} — ${method.holes.join(", ")}: <a href=${method.link.url}>${method.link.text}</a></li>`)}</ul></div>` : ""}<details><summary>Field definitions (${report.definitions.length})</summary><table class="table"><thead><tr><th>Field</th><th>LORE definition</th></tr></thead><tbody>${report.definitions.map(field => html`<tr><th scope="row">${field.name}</th><td>${field.description}</td></tr>`)}</tbody></table></details></section>`
+    const aliases = {srmsection: ["srmsectionold"], srmdiscrete: ["srmdiscreteold"]}
+    const reportCodes = [reportName, ...(aliases[reportName] || [])]
+    const methods = methodsForReport(reportCodes)
+    return html`<section class="lore-report-description">
+        <h3>${report.title}</h3>
+        <blockquote>${report.description.map(paragraph => html`<p>${paragraph}</p>`)}</blockquote>
+        <p class="lore-citation"><strong>Source:</strong> International Ocean Discovery Program, <cite>LORE: ${report.title} (${reportCodes.join(", ")}), “About this report”</cite>, undated. Accessed December 14, 2026.</p>
+        ${report.references.length ? html`<p><strong>References listed in LORE:</strong> ${report.references.map((reference, index) => html`${index ? "; " : ""}${reference.url ? html`<a href=${reference.url}>${reference.text}</a>` : reference.text}`)}</p>` : ""}
+        ${methods.length ? html`<div class="expedition-methods"><strong>Expedition methods for holes with data:</strong><ul>${methods.map(method => html`<li>Expedition ${method.expedition} — ${method.holes.join(", ")}: <a href=${method.link.url}>${method.link.text}</a></li>`)}</ul></div>` : ""}
+        <details><summary>Field definitions (${report.definitions.length})</summary><p>Definitions below are transcribed from the LORE “About this report” source cited above.</p><table class="table"><thead><tr><th>Field</th><th>LORE definition</th></tr></thead><tbody>${report.definitions.map(field => html`<tr><th scope="row">${field.name}</th><td><q>${field.description}</q></td></tr>`)}</tbody></table></details>
+    </section>`
 }
-html`${loreDetails.map(({name, report}) => renderLoreReport(report, name))}${undocumentedLoreReports.length ? html`<p><em>No description for these report codes was included in the supplied LORE text: ${undocumentedLoreReports.join(", ")}.</em></p>` : ""}`
+renderLoreReports = reportNames => {
+    const loreDetails = reportNames.filter(name => loreReports[name]).map(name => ({
+        name,
+        report: loreReports[name]
+    }))
+    const undocumented = reportNames.filter(name => !loreReports[name])
+    return html`<div><h3>LORE report descriptions</h3><p>These descriptions refer to the LORE report, not necessarily every expedition's methods or data availability. Check the linked report and expedition publications before interpreting measurements.</p>${loreDetails.map(({name, report}) => renderLoreReport(report, name))}${undocumented.length ? html`<p><em>No description for these report codes was included in the supplied LORE text: ${undocumented.join(", ")}.</em></p>` : ""}</div>`
+}
 ```

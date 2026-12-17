@@ -1,0 +1,35 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Contains:** sample identifiers and classifications, and whole-round piece lengths<br>
+**Unit of record:** sample or core piece<br>
+**LORE reports:** `samples`, `piecelog`, `personalsamples`, `shipboardsamples`, `mixedsamples`, `unclasssamples`
+:::
+
+#### In plain language
+
+Sample reports help identify material taken from a core and distinguish shipboard, personal, mixed and unclassified samples. Piece logs record lengths for whole-round pieces and, where available, their split halves.
+
+#### Quality and caveats
+
+::: {.callout-note title="Sample categories can overlap"}
+Mixed samples have both shipboard and personal-sample identifiers. Check the definitions before combining reports or counting samples.
+:::
+
+::: {.callout-note title="Sample report counts"}
+Counts for personal, shipboard and mixed reports are grouped summary rows, not individual samples.
+:::
+
+::: {.callout-note title="Lengths have different purposes"}
+Piece-log fields include bin, whole-round and half lengths. Check which length is used for the question or depth calculation.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["samples", "piecelog", "personalsamples", "shipboardsamples", "mixedsamples", "unclasssamples"])
+renderLoreReports(["samples", "piecelog", "personalsamples", "shipboardsamples", "mixedsamples", "unclasssamples"])
+```

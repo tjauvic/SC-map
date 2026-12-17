@@ -1,5 +1,3 @@
-# Paleomagnetism {#sec-pmag}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
@@ -8,25 +6,16 @@ Compiled from IODP shipboard methods; awaiting expert review
 **Measures:** remanent magnetization direction (declination, inclination) and intensity<br>
 **Instruments:** superconducting rock magnetometer (SRM); spinner magnetometer for discrete samples<br>
 **Spacing:** continuous along archive halves; discrete cubes at selected depths<br>
-**LORE reports:** `srmsection`, `srmdiscrete`<br>
+**LORE reports:** `srmsection`, `srmdiscrete`, `spinner`, `orient`; legacy codes `srmsectionold`, `srmdiscreteold`<br>
 **Holes with data:** varies by expedition
 :::
 
-## In plain language
+#### In plain language
 
-Rocks and sediment can keep a record of Earth's magentic field from when they formed. Reversals of that field help date cores. This is different to magnetic susceptibility which is the magnetic reponsed to a field applied in the lab.
+Rocks and sediment can keep a record of Earth's magnetic field from when they formed. Reversals of that field help date cores. This is different from magnetic susceptibility, which is the magnetic response to a field applied in the lab.
+SRM and JR6 reports describe magnetization; orientation reports record core orientation and provide context for directional interpretation. The legacy SRM codes are alternative report codes, not additional independent measurements.
 
-## How it was collected
-
-**Section halves (`srmseciton`).** Natural remenance is measured on archive halves, then again after stepwise alternating-field demagnetization, often up to about 20 mT.
-
-**Discrete samples (`srmdiscrete`).** Cubers or minicores get more detailed alternating-field or thermal demagnetization.
-
-## What typical values look like
-
-Intenisty spans many orders of magnituede, from weak carbonate to strong basalt. Away from the quator, normal and reversed polarity usually show as inclinations of opposite sign.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Drilling overprint"}
 The drill string can impose a magnetization, often steeply downward. Do not interpret the raw natural remanence alone; use demagnetized steps.
@@ -42,15 +31,12 @@ The sensors integrate over several centimeters (about 7 to 9 cm), so values near
 
 Quality control used: tray background correction and instrument noise checks.
 
-## Get the data for your holes
+#### Get the data for your holes
+
+LORE currently lists the JR6 discrete report as `spinner`; the supplied description below uses the older code `jr6discrete`.
 
 ```{ojs}
 //| echo: false
-report_names = ["srmsection", "srmdiscrete"]  // confirm "srmdiscrete" in LORE
+renderProductLinks(["srmsection", "srmdiscrete", "srmsectionold", "srmdiscreteold", "spinner", "orient"])
+renderLoreReports(["srmsection", "srmdiscrete", "jr6discrete", "orient"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

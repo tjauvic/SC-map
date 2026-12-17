@@ -1,4 +1,6 @@
-# What's New
+---
+title: What's New
+---
 
 A running log of changes, newest first.
 

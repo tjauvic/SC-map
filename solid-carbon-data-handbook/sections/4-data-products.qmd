@@ -1,35 +1,148 @@
-# Data Products
+---
+title: Data Products
+---
 
-A data product here is one kind of measurement on core, held in LORE as a named report. Each has its own page, written in plain language and built to the same pattern, so once you have read one you can read the rest.
+Data products are organized by source. Expand a product for quick facts, a plain-language explanation, quality caveats, and links to the data and LORE report descriptions.
 
-## How each product page is laid out
+```{ojs}
+//| echo: false
+//| output: false
+links = FileAttachment("/data/links.csv").csv()
+cov = FileAttachment("/data/coverage.csv").csv({typed: true})
+linkMap = new Map(links.map(d => [d.hole_spec + "|" + d.report_name, d.url]))
+renderProductLinks = reportNames => {
+    const coverageMap = new Map(cov.map(d => [d.hole + "|" + d.report_name, d]))
+    const reportCoverage = cov.filter(d => reportNames.includes(d.report_name))
+    const rows = reportCoverage.filter(d => !d.error && Number.isFinite(d.n_records) && d.n_records > 0)
+        .map(d => ({hole: d.hole, scope: "hole", report: d.report_name, records: d.n_records,
+                    url: linkMap.get(d.hole + "|" + d.report_name)}))
+    const unavailableCounts = reportNames.filter(name => {
+        const checks = reportCoverage.filter(d => d.report_name === name)
+        const reportLinks = links.filter(d => d.report_name === name)
+        return !checks.length ||
+            [...holesOfInterest].some(hole => {
+                const check = coverageMap.get(hole + "|" + name)
+                return !check || check.error || !Number.isFinite(check.n_records)
+            }) ||
+            checks.some(d => d.error || !Number.isFinite(d.n_records)) ||
+            reportLinks.some(link => {
+                if (link.scope !== "hole") return true
+                const check = coverageMap.get(link.hole_spec + "|" + name)
+                return !check || check.error || !Number.isFinite(check.n_records)
+            })
+    })
+    const noRecords = reportNames.filter(name =>
+        !unavailableCounts.includes(name) && !rows.some(row => row.report === name))
+    return html`<div>
+        <p>Only holes with a positive count in the handbook's coverage data are listed. Counts reflect the coverage check, not necessarily current LORE availability.</p>
+        ${noRecords.length ? html`<p>No records were found in the coverage check for: ${noRecords.join(", ")}.</p>` : ""}
+        ${unavailableCounts.length ? html`<p>Coverage is incomplete or unverified for: ${unavailableCounts.join(", ")}. Missing counts do not establish whether data exist; unverified links are not shown.</p>` : ""}
+        ${rows.length ? Inputs.table(rows, {
+        columns: ["hole", "scope", "report", "records", "url"],
+        header: {hole: "Associated hole(s)", scope: "Link scope", report: "LORE report", records: "Records in LORE", url: "Link"},
+        format: {
+            url: d => d ? html`<a href="${d}" target="_blank" rel="noopener noreferrer">Open data link</a>` : "link not generated"
+        },
+        sort: "hole"
+    }) : ""}
+    </div>`
+}
+```
 
-1. **In plain language.** What is being measured and why it matters.
-2. **How it was collected.** The instrument and settings.
-3. **What typical values look like.** So you can spot a suspicious number.
-4. **Quality and caveats.** What to watch out for, each as its own box.
-5. **Get the data for your holes.** A table of links into LORE.
-6. **Sources.** Where each claim comes from.
+{{< include ../_lore-report-details.qmd >}}
 
-| Product | LORE reports | Holes with records | Page status |
-|---|---|---|---|
-| [Carbonate, carbon and nitrogen](../types/carbon-carbonate.qmd) | `carbonates` | varies by expedition | awaiting expert review |
-| [Color reflectance](../types/color-reflectance.qmd) | `rsc` | varies by expedition | awaiting expert review |
-| [Core images and RGB](../types/core-imaging.qmd) | `corephoto`, `lsimg`, `rgb` | varies by expedition | awaiting expert review |
-| [Formation temperature](../types/downhole-temperature.qmd) | `dhtemp` | varies by expedition | awaiting expert review |
-| [Gas safety and source rock analysis](../types/gas.qmd) | `gaselements`, `sra` | varies by expedition | awaiting expert review |
-| [Gamma ray attenuation bulk density](../types/gamma-ray-attenuation.qmd) | `gra` | 327-U1362A | awaiting expert review |
-| [ICP-AES solid geochemistry](../types/icp-aes.qmd) | `icpaes` | varies by expedition | awaiting expert review |
-| [Interstitial water chemistry](../types/interstitial-water.qmd) | `iw` | varies by expedition | awaiting expert review |
-| [Magnetic susceptibility](../types/magnetic-susceptibility.qmd) | `ms`, `mspoint` | 327-U1362A | awaiting expert review |
-| [Moisture and density](../types/moisture-and-density.qmd) | `mad` | 327-U1362A (73 records), 301-U1301B (12) | awaiting expert review |
-| [Natural gamma radiation](../types/natural-gamma-ray.qmd) | `ngr` | 327-U1362A | awaiting expert review |
-| [Paleomagnetism](../types/paleomagnetism.qmd) | `srmsection`, `srmdiscrete` | varies by expedition | awaiting expert review |
-| [P-wave velocity](../types/pulse-wave-velocity.qmd) | `pwl`, `pwc`, `pwb` | varies by expedition | awaiting expert review |
-| [Sediment strength](../types/strength.qmd) | `avs`, `torvane`, `pen` | varies by expedition | awaiting expert review |
-| [Thermal conductivity](../types/thermal-conductivity.qmd) | `tcon` | 327-U1362A (6 records) | awaiting expert review |
-| [X-ray diffraction](../types/x-ray-diffraction.qmd) | `xrd` | varies by expedition | awaiting expert review |
+## IODP/ODP
 
-## How the products relate
+These measurements, images and supporting records are available as named reports in LORE. All handbook descriptions are awaiting expert review. Report descriptions and field definitions are provided alongside data links.
 
-Several products measure related properties in different ways, and the pages point out where they disagree. For example, GRA gives density continuously along the whole core, while MAD gives density on chosen discrete samples. Magnetic susceptibility, GRA and natural gamma radiation are all non-destructive scans along the core, while MAD, discrete P-wave velocity and thermal conductivity come from separate samples or probes. Use the caveats on each page before comparing them.
+:::: {.callout-note collapse="true" title="Hole, core and section summaries" #product-summaries}
+{{< include ../types/summaries.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Drilling and coring operations" #product-drilling}
+{{< include ../types/drilling-operations.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Samples and piece logs" #product-samples}
+{{< include ../types/samples.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Depth correlation and splicing" #product-depth-correlation}
+{{< include ../types/depth-correlation.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Carbonate, carbon and nitrogen" #product-carbonate}
+{{< include ../types/carbon-carbonate.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Color reflectance" #product-rsc}
+{{< include ../types/color-reflectance.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Core images and RGB" #product-images}
+{{< include ../types/core-imaging.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Microscopic and thin-section images" #product-micro-imaging}
+{{< include ../types/microscopic-imaging.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Formation temperature" #product-temperature}
+{{< include ../types/downhole-temperature.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Gas safety and source rock analysis" #product-gas}
+{{< include ../types/gas.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Gamma ray attenuation bulk density" #product-gra}
+{{< include ../types/gamma-ray-attenuation.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="ICP-AES solid geochemistry" #product-icpaes}
+{{< include ../types/icp-aes.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Interstitial water chemistry" #product-iw}
+{{< include ../types/interstitial-water.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Magnetic susceptibility" #product-ms}
+{{< include ../types/magnetic-susceptibility.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Moisture and density" #product-mad}
+{{< include ../types/moisture-and-density.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Natural gamma radiation" #product-ngr}
+{{< include ../types/natural-gamma-ray.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Paleomagnetism" #product-pmag}
+{{< include ../types/paleomagnetism.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="P-wave velocity" #product-pwave}
+{{< include ../types/pulse-wave-velocity.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Sediment strength" #product-strength}
+{{< include ../types/strength.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="Thermal conductivity" #product-tcon}
+{{< include ../types/thermal-conductivity.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="X-ray diffraction" #product-xrd}
+{{< include ../types/x-ray-diffraction.qmd >}}
+::::
+
+:::: {.callout-note collapse="true" title="X-ray fluorescence" #product-xrf}
+{{< include ../types/x-ray-fluorescence.qmd >}}
+::::
+
+### How the products relate
+
+Several products measure related properties in different ways. For example, GRA gives density continuously along the whole core, while MAD gives density on chosen discrete samples. Magnetic susceptibility, GRA and natural gamma radiation are all non-destructive scans along the core, while MAD, discrete P-wave velocity and thermal conductivity come from separate samples or probes. Use the caveats for each product before comparing them.

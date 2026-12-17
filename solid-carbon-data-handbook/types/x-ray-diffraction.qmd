@@ -1,5 +1,3 @@
-# X-ray Diffraction {#sec-xrd}
-
 ::: {.badge-unverified}
 Compiled from IODP  shipboard methods; awaiting expert review
 :::
@@ -12,22 +10,12 @@ Compiled from IODP  shipboard methods; awaiting expert review
 **Holes with data:** varies by expedition
 :::
 
-## In plain language
+#### In plain language
 
-Each mineral scatters X-rays in its own pattern. XRD identifies the minerals in a powder, but it
+Each mineral scatters X-rays in its own pattern of peaks. XRD identifies crystalline minerals in a powder, but it
 does not easily say exactly how much of each there is.
 
-## How it was collected
-
-**Bulk powder.** Samples are dried, ground, mounted and scanned (4 to 70° 2θ on Exp 401).
-
-**Clay fraction.** The less than 2 µm fraction is scanned air-dried and again after ethylene glycol treatment to find swelling clays.
-
-## What typical values look like
-
-Output is a pattern of peaks, not a single number. Common phases include calcite, quartz, feldspar and clay minerals.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Abundances are semiquantitative at best"}
 Use them for relative changes, not absolute percentages.
@@ -39,15 +27,10 @@ Biogenic silica, volcanic glass and organic matter produce no sharp peaks and li
 
 Quality control used: instrument checks against reference material; confirm the procedure in the expedition methods.
 
-## Get the data for your holes
+#### Get the data for your holes
 
 ```{ojs}
 //| echo: false
-report_names = ["xrd"]
+renderProductLinks(["xrd"])
+renderLoreReports(["xrd"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

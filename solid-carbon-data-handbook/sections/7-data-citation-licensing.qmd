@@ -1,4 +1,6 @@
-# Data Citation and Licensing
+---
+title: Data Citation and Licensing
+---
 
 ::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
 

@@ -1,0 +1,31 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Contains:** hole locations and operations, core recovery, section lengths and depths<br>
+**Unit of record:** hole, core or section, depending on the report<br>
+**LORE reports:** `holesum`, `holesumlist`, `coresum`, `sectsum`
+:::
+
+#### In plain language
+
+These reports provide a starting point for understanding where a hole was drilled and how its recovered material is organized. Hole summaries give the broad context; core and section summaries describe progressively smaller parts of the recovered material.
+
+#### Quality and caveats
+
+::: {.callout-note title="Check which depth and length is reported"}
+Drilling advancement, recovered core length and section depths describe different things. Check the field definitions and expedition documentation before comparing or combining them.
+:::
+
+::: {.callout-note title="Summaries are not measurement results"}
+Use the relevant measurement reports for analytical values and the expedition reports for additional context.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["holesum", "holesumlist", "coresum", "sectsum"])
+renderLoreReports(["holesum", "holesumlist", "coresum", "sectsum"])
+```

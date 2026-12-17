@@ -1,5 +1,3 @@
-# Sediment Strength {#sec-strength}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
@@ -8,26 +6,15 @@ Compiled from IODP shipboard methods; awaiting expert review
 **Measures:** undrained shear strength and compressive strength (kPa)<br>
 **Instruments:** automated vane shear (AVS), Torvane, pocket penetrometer<br>
 **Spacing:** discrete points in the working half<br>
-**LORE reports:** `avs`, `torvane`, `pen`<br>
+**LORE reports:** `avs`, `tor` (Torvane), `penetrate` (penetrometer)<br>
 **Holes with data:** varies by expedition
 :::
 
-## In plain language
+#### In plain language
 
 These tests show how stiff sediment is. Quantifies how much force it takes to twist a small vane or push a probe into it.
 
-## How it was collected
-
-**Vane Shear.** A four-bladed vane is inserted and rotated until the sediment fails.
-
-**Torvane.** A hand-held rotatry device is applied to the surface.
-
-**Penetrometer.** A spring-loaded probe is pushed a fixed distance (6.4 mm) into the working half (compressive strenght is about twice the undrained shear strength).
-
-## What typical values look like
-Rule-of-thumb: near seafloor mud a few to about 20 kPa, increasing with burial to over 100 kPa.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Only valid in cohesive, saturated sediment"}
 Sand and silt layers give unreliable results.
@@ -41,15 +28,12 @@ Stiff sediment cracks rather than shears. Limits quoted vary: vane data above ro
 Quality control used: instrument-specific calibration; check each expedition for vane size,
 rotation rate and penetrometer foot.
 
-## Get the data for your holes
+#### Get the data for your holes
+
+LORE currently lists Torvane and penetrometer reports as `tor` and `penetrate`; the supplied descriptions below use the older codes `torvane` and `pen`.
 
 ```{ojs}
 //| echo: false
-report_names = ["avs", "torvane", "pen"]  // confirm identifiers in LORE
+renderProductLinks(["avs", "tor", "penetrate"])
+renderLoreReports(["avs", "torvane", "pen"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

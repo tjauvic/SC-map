@@ -1,15 +1,17 @@
-# Metadata and File Formats
+---
+title: Metadata and File Formats
+---
 
 Metadata guidance is organized by data source. Expand a source below for its field definitions and documentation practices.
 
 ::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
 
-Use the product page to identify a LORE report and its fields. Use the expedition or leg report to confirm how the data were collected. **Expedition-specific methods and explanatory notes are the primary metadata for instruments, sampling, and shipboard procedures; LORE field descriptions alone do not provide that context.**
+Use the product description to identify a LORE report and its fields. Use the expedition or leg report to confirm how the data were collected. **Expedition-specific methods and explanatory notes are the primary metadata for instruments, sampling, and shipboard procedures; LORE field descriptions alone do not provide that context.**
 
 ## Find fields and methods
 
-1. In [Data Products](4-data-products.qmd), find the data type page associated with your LORE report code.
-2. On the data type page, expand **Field definitions** under **LORE report descriptions** to look up column names and their meanings.
+1. In [Data Products](4-data-products.qmd), expand the data type associated with your LORE report code.
+2. Expand **Field definitions** under **LORE report descriptions** to look up column names and their meanings.
 3. Use the expedition prefix to find the corresponding expedition or leg methods below. Check the methods subsection for your measurement.
 
 | Hole ID prefix | Primary expedition/leg metadata |

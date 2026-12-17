@@ -1,4 +1,6 @@
-# Core Gallery
+---
+title: Core Gallery
+---
 ::: {.callout-note title="Stub"}
 Area on site for organizing and showing images of cores/core sections
 :::

@@ -1,5 +1,3 @@
-# Thermal Conductivity {#sec-tcon}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
@@ -12,17 +10,10 @@ Compiled from IODP shipboard methods; awaiting expert review
 **Holes with data:** varies by expedition
 :::
 
-## In plain language
+#### In plain language
 A probe warms the material gently and records how fast the temperature rises. Combined with the downhole temperatures, this give heat flow.
 
-## How it was collected
-**Soft sediment.** A needle is inserted through a small hole in the liner of the whole-round section.
-**Lithified sediment and hard rock.** A half-space puck is placed on a flat split surface, with the piece equilbriated in seawater. Each reported value is usually an average of about three heating cycles.
-
-## What typical values look like
-Rule-of-thumb: water-rich sediment 0.8 to 1.2 W/(m*K); lithified sediment 1.3 to 3; basalt 1.5 to 2.2.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Poor probe contact"}
 Cracks and gaps, common in XCB and RCB cores, often cause failed or unreliable measurements.
@@ -35,15 +26,10 @@ Check the methods before using values for heat flow; temperature and pressure co
 Quality control used: a reference standard of known conductivity (for example MACOR, with results
 required within 2%).
 
-## Get the data for your holes
+#### Get the data for your holes
 
 ```{ojs}
 //| echo: false
-report_names = ["tcon"]  // confirm identifier in LORE
+renderProductLinks(["tcon"])
+renderLoreReports(["tcon"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

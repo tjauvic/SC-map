@@ -1,0 +1,32 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Measures:** elemental signals related to chemical composition<br>
+**Instruments:** portable X-ray fluorescence instrument or shore-based XRF core scanner<br>
+**Sampling:** selected points or scans along core sections, depending on instrument<br>
+**LORE reports:** `pxrf` (portable), `xrfsum` (shore-based)
+:::
+
+#### In plain language
+
+X-ray fluorescence helps identify changes in elemental composition. Portable XRF can measure selected points on core material, while shore-based scanners measure many points along a core. This differs from X-ray diffraction, which identifies crystalline minerals.
+
+#### Quality and caveats
+
+::: {.callout-warning title="Check what the values represent"}
+Reported signals and calibrated concentrations are not necessarily interchangeable. Check the report fields, calibration and expedition or laboratory methods before making quantitative comparisons.
+:::
+
+::: {.callout-note title="Instruments and sample surfaces differ"}
+Portable spot measurements and shore-based scans use different setups. Sample preparation, surface conditions and measurement settings should be considered when comparing results.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["pxrf", "xrfsum"])
+renderLoreReports(["pxrf", "xrfsum"])
+```

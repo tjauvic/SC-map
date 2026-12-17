@@ -1,5 +1,3 @@
-# Moisture and Density {#sec-mad}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methodsl; awaiting expert review
 :::
@@ -8,22 +6,16 @@ Compiled from IODP shipboard methodsl; awaiting expert review
 **Measures:** wet and dry bulk density, grain density, porosity, water content, void ratio ·<br>
 **Instruments:** balance system, drying oven, helium pycnometer (measures density) ·<br>
 **Spacing:** discrete samples, often one or two per core ·<br>
-**LORE reports:** `mad` ·<br>
+**LORE reports:** `mad` (measurements), `containers` (container metadata) ·<br>
 **Holes with data:** varies by expeditio ·
 :::
 
-## In plain language
+#### In plain language
 
-A small piece of core is weighed wet, then it is dried and both its weight and volume are recordeded. From these three numbers come density and porosity. It is the main reference for checking logger density.
+A small piece of core is weighed wet, then dried and weighed again, and its volume is measured. From these measurements come density and porosity. It is the main reference for checking logger density.
+The container report records masses and volumes of containers used for unconsolidated samples; it is supporting metadata rather than a sample measurement.
 
-## How it was collected
-
-Samples of roughly 7 to 10 cm^3 are taken from the working half. Hard rock cubes or wegeds are first saturated in seawater under vacuum. After weighting wet, samples are dried at 105 degrees celsius for about 24 hours, cooled in a desicator, weighed dry and measured in a helium pycnometer.
-
-## What typical values look like
-Generally, expect grain density about 2.6 to 2.8 g/cm^3 for most sediment and 2.9 to 3.0 gm/cm^3 for fresh basalt. Porosity ranges from ~70% in ocean floor sediments, to as low as a few percent in massive rock.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Salt correction relies on assumed values"}
 Salt left behind on drying is corrected using assumed pore-water salinity and density, and salt density. These constants can differ slightly between expeditions.
@@ -39,14 +31,9 @@ Intervals that are unsuitable, deformed or reserved for other work are skipped. 
 
 Quality control used: balance checked with reference masses. Pyconometer checked with calibration spheres.
 
-## Get the data for your holes
+#### Get the data for your holes
 ```{ojs}
 //| echo: false
-report_names = ["mad"]  // confirm identifier in LORE
+renderProductLinks(["mad", "containers"])
+renderLoreReports(["mad", "containers"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

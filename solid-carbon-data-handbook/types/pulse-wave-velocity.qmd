@@ -1,5 +1,3 @@
-# P-wave Velocity {#sec-pwave}
-
 ::: {.badge-unverified}
 Compiled from IODP shipboard methods; awaiting expert review
 :::
@@ -12,22 +10,11 @@ Compiled from IODP shipboard methods; awaiting expert review
 **Holes with data:** varies by expedition
 :::
 
-## In plain language
+#### In plain language
 
 This is how fast a sound pulse travels through the matrial. It rises as seidment compacts and cements, and helps tie cores to seismic reflection data.
 
-## How it was collected
-
-**Logger (`pwl`).** 500 kHz transducers send a pulse across the whole-round core in its liner.
-
-**Caliper {`pwc`}.** Transducers are presssed against a section half, cube, or wedge. Cubes can be measured in x, y, or z to look for anisotropy (changes in traits by orientation). 
-
-**Bayonet (`pwb`).** Pairs of probes are pushed into soft sediment in the working half.
-
-## What typical values look like
-Soft sediments 1500 to 1700 m/s; sedimentary rock 2000 to 4500 m/s; basalt 4000 to 6000 m/s.
-
-## Quality and caveats
+#### Quality and caveats
 
 ::: {.callout-warning title="Logger data from rotary cores are often unusable"}
 The logger needs good contact between core and liner. XCB and RCB cores commonly fail this, and the logger is often not used at all on hard rock. Use caliper data there.
@@ -39,15 +26,10 @@ Values are measured at surface pressure and temperature. Downhole (sonic log) ve
 
 Quality control used: a water-filled liner for the logger; acrylic or aluminum standards and deionized water for the caliper and bayonet probes.
 
-## Get the data for your holes
+#### Get the data for your holes
 
 ```{ojs}
 //| echo: false
-report_names = ["pwl", "pwc", "pwb"]
+renderProductLinks(["pwl", "pwc", "pwb"])
+renderLoreReports(["pwl", "pwc", "pwb"])
 ```
-
-{{< include ../_links.qmd >}}
-
-{{< include ../_lore-report-details.qmd >}}
-
-## Sources

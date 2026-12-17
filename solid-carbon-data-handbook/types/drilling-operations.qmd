@@ -1,0 +1,33 @@
+::: {.badge-unverified}
+Based on LORE report descriptions; awaiting expert review
+:::
+
+::: {.quick-facts}
+**Contains:** drilling and coring information, coring types and hole operations<br>
+**Unit of record:** hole or core, depending on the report<br>
+**LORE reports:** `opsallcore`, `opsapccore`, `opshalfcore`, `opsxcbcore`, `opsrcbcore`, `opsholesumry`, `coretypesum`
+:::
+
+#### In plain language
+
+These reports describe how holes were drilled and cores were recovered. The all-cores report covers multiple coring methods; the APC, HLAPC, XCB and RCB reports select particular core types. Hole and core-type summaries provide related operational context.
+
+#### Quality and caveats
+
+::: {.callout-note title="Reports may overlap"}
+A core can appear in the all-cores report and a method-specific report. Avoid counting it twice when combining exports.
+:::
+
+The hole drilling summary can contain more than one displayed row per hole; its count is the number of report rows, not the number of holes.
+
+::: {.callout-note title="Check expedition methods"}
+Core type and recovery affect how measurements should be interpreted. Consult the expedition report for procedures and operational details.
+:::
+
+#### Get the data for your holes
+
+```{ojs}
+//| echo: false
+renderProductLinks(["opsallcore", "opsapccore", "opshalfcore", "opsxcbcore", "opsrcbcore", "opsholesumry", "coretypesum"])
+renderLoreReports(["opsallcore", "opsapccore", "opshalfcore", "opsxcbcore", "opsrcbcore", "opsholesumry", "coretypesum"])
+```

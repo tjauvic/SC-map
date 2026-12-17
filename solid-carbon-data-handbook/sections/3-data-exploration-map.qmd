@@ -1,4 +1,6 @@
-# Data Exploration Map
+---
+title: Data Exploration Map
+---
 
 Where the 24 holes are, what data exists for each, and what the seafloor and the CORK look like below the surface. Use the map to find holes and data; use the 3D viewer to see the geology and the instruments.
 
@@ -27,7 +29,7 @@ between the to-scale and 5x vertical seafloor models and the CORK at Hole 327-U1
 
 ## The 24 Holes
 
-Priority groups are organized by role in the Solid Carbon study: **Primary** covers the injection site and the key monitoring holes; **Secondary** covers the nearby sites commonly used to characterize the locale; **Reference** marks the regional comparison holes. Available data lists product families with non-zero record counts in `links.csv`; it does not include every LORE report. Select a data type to open its LORE report for that hole. The expedition methods link opens the methods chapter used to document that expedition's setup; Expedition 328 links to its preliminary report because no dedicated methods chapter is available.
+Priority groups are organized by role in the Solid Carbon study: **Primary** covers the injection site and the key monitoring holes; **Secondary** covers the nearby sites commonly used to characterize the locale; **Reference** marks the regional comparison holes. Available data lists all reports with non-zero record counts in `coverage.csv`, including reports without handbook product descriptions. Select a report to open its LORE link for that hole. The expedition methods link opens the methods chapter used to document that expedition's setup; Expedition 328 links to its preliminary report because no dedicated methods chapter is available.
 
 ```{ojs}
 //| echo: false
@@ -62,33 +64,7 @@ holes = [
 methodCatalogData = FileAttachment("/data/expedition-methods.json").json()
 expeditionMethods = methodCatalogData.expeditions
 
-products = [
-    {label: "AVS", reports: ["avs"]},
-    {label: "carbonate", reports: ["carbonates"]},
-    {label: "core images", reports: ["corephoto", "lsimg", "rgb"]},
-    {label: "downhole temperature", reports: ["dhtemp"]},
-    {label: "gas", reports: ["gaselements"]},
-    {label: "GRA", reports: ["gra"]},
-    {label: "ICP-AES", reports: ["icpaes"]},
-    {label: "interstitial water", reports: ["iw"]},
-    {label: "MAD", reports: ["mad"]},
-    {label: "MS", reports: ["ms"]},
-    {label: "point MS", reports: ["mspoint"]},
-    {label: "NGR", reports: ["ngr"]},
-    {label: "paleomagnetism", reports: ["srmsection", "srmdiscrete", "srmsectionold", "srmdiscreteold"]},
-    {label: "P-wave", reports: ["pwl", "pwc", "pwb", "pws", "pwcdiscrete"]},
-    {label: "reflectance", reports: ["rsc"]},
-    {label: "thermal conductivity", reports: ["tcon"]},
-    {label: "XRD", reports: ["xrd"]}
-]
-
-coverageMap = new Map(
-    coverage
-        .filter(d => d.n_records > 0)
-        .map(d => [d.hole + "|" + d.report_name, d.n_records])
-)
-
-linkMap = new Map(links.map(d => [d.hole_spec + "|" + d.report_name, d.url]))
+linkMap = new Map(links.map(d => [d.hole_spec + "|" + d.report_name, d]))
 
 tableRows = holes.map(({id, priority}) => {
     const [expedition, siteAndHole] = id.split("-")
@@ -96,14 +72,17 @@ tableRows = holes.map(({id, priority}) => {
     const hole = siteAndHole.slice(-1)
     const methods = expeditionMethods[expedition]
     if (!methods) throw new Error(`Missing expedition methods source for ${expedition}`)
-    const available = products.flatMap(product => {
-        const report = product.reports.find(name => coverageMap.has(id + "|" + name))
-        if (!report) return []
-
-        const url = linkMap.get(id + "|" + report)
-        if (!url) throw new Error(`Missing data link for ${id} ${report}`)
-        return [{label: product.label, url}]
-    })
+    const available = coverage
+        .filter(row => row.hole === id && row.n_records > 0)
+        .map(row => {
+            const link = linkMap.get(id + "|" + row.report_name)
+            if (!link || !link.url) throw new Error(`Missing data link for ${id} ${row.report_name}`)
+            const name = row.display_name && !row.display_name.startsWith("Standard")
+                ? row.display_name
+                : link.path.split(" > ").pop() + (row.display_name || "").slice("Standard".length)
+            return {label: `${name} (${row.report_name})`, url: link.url}
+        })
+        .sort((a, b) => a.label.localeCompare(b.label))
 
     return {expedition, site, hole, priority, available, methods}
 })
@@ -126,8 +105,8 @@ html`<table class="table">
             <td>${row.hole}</td>
             <td>${row.priority}</td>
             <td>${row.available.length
-                ? html`${row.available.map((item, i) => html`<a href="${item.url}" target="_blank" rel="noopener">${item.label}</a>${i < row.available.length - 1 ? ", " : ""}`)}`
-                : "No records for the listed product families"}</td>
+                ? html`${row.available.map((item, i) => html`<a href="${item.url}" target="_blank" rel="noopener">${item.label}</a>${i < row.available.length - 1 ? html`<span>, </span>` : ""}`)}`
+                : "No records found"}</td>
             <td><a href="${row.methods.link.url}" target="_blank" rel="noopener">${row.methods.title}</a></td>
         </tr>`)}
     </tbody>

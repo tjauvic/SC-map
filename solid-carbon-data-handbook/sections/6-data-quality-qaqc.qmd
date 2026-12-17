@@ -1,4 +1,6 @@
-# Data Quality
+---
+title: Data Quality
+---
 ::: {.callout-note title="Stub"}
 Assessing the data quality, how we track it, how the ODP/IODP assess it. What tools we offer to assess it
 :::
