@@ -27,7 +27,6 @@ The solid carbon project is a trans-disciplinary research effort to improve our 
 | Judge whether the data are fit for your use | [6. Data Quality & QA/QC](sections/6-data-quality-qaqc.qmd) |
 | Cite the data, or check reuse terms | [7. Data Citation & Licensing](sections/7-data-citation-licensing.qmd) |
 | Know what is in a file and what the columns mean | [8. Metadata & File Format](sections/8-metadata-file-format.qmd) |
-| See the cores themselves | [9. Core Gallery](sections/9-core-gallery.qmd) |
 | Find the papers and reports behind the data | [10. Science and Publications](sections/10-science-publications.qmd) |
 | See what changed recently | [2. What's New](sections/2-whats-new.qmd) |
 

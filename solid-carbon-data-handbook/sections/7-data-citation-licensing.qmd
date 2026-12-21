@@ -2,6 +2,8 @@
 title: Data Citation and Licensing
 ---
 
+Data citation and licensing guidance is organized by data source. Expand a source below for its specific citation and licensing recommendations.
+
 ::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
 
 When using LORE data, cite **both** the specific LORE request and the expedition or leg report for the hole. LORE request URLs have no DOI: keep the complete URL and your access date. Use the expedition report DOI below for a persistent publication citation.
@@ -32,5 +34,19 @@ Include the report code, hole, full request URL, and date accessed. Add the matc
 > International Ocean Discovery Program. ([year]). LORE [report code] data for Hole [hole]. Retrieved [date] from [full request URL].
 
 Example: [LORE GRA data for Hole 327-U1362A](https://web.iodp.tamu.edu/LORE/?reportName=gra&appl=LORE&action=show&filters=%5B%22x_expedition%20in%20(%27327%27)%22,%22x_site%20in%20(%27U1362%27)%22,%22x_hole%20in%20(%27A%27)%22%5D&postretrieve=%7B%22scale_id%22:%2211331%22%7D) (replace the example with your own access date).
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada (Oceans 3.0)"}
+
+Use the citation supplied by Oceans 3.0 for the dataset or data request. ONC's citation guidance describes a dataset DOI and, for subset queries, a query PID and access date to help identify the exact selection. Preserve the citation, query identifier, device, selected time range, and request options with your downloaded data.
+
+Follow the terms shown by ONC for the specific dataset; do not assume that access to a data page establishes reuse terms. See [ONC Data Citations](https://wiki.oceannetworks.ca/spaces/DP/pages/78414590/Data+Citations).
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)"}
+
+Record the Ocean Networks Canada/NEPTUNE source, IRIS DMC network code NV, station, channel, time interval, access date, and any dataset or network DOI provided by IRIS DMC. Follow [EarthScope's seismic data citation guidance](https://www.earthscope.org/how-to-cite/) and retain any required acknowledgment. Confirm applicable data-use terms with the source.
 
 :::

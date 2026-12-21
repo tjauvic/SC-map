@@ -2,7 +2,7 @@
 title: Data Products
 ---
 
-Data products are organized by source. Expand a product for quick facts, a plain-language explanation, quality caveats, and links to the data and LORE report descriptions.
+Data products are organized by source. Expand a product for an overview, available data and source-specific notes.
 
 ```{ojs}
 //| echo: false
@@ -146,3 +146,31 @@ These measurements, images and supporting records are available as named reports
 ### How the products relate
 
 Several products measure related properties in different ways. For example, GRA gives density continuously along the whole core, while MAD gives density on chosen discrete samples. Magnetic susceptibility, GRA and natural gamma radiation are all non-destructive scans along the core, while MAD, discrete P-wave velocity and thermal conductivity come from separate samples or probes. Use the caveats for each product before comparing them.
+
+## Ocean Networks Canada (Oceans 3.0)
+
+Oceans 3.0 provides time-series from seafloor and borehole instruments. Available products depend on the instrument and selected time range; the linked device pages show the current catalog.
+
+::: {.callout-note collapse="true" title="CORK and autonomous pressure measurements" #product-onc-pressure}
+
+The listed devices provide pressure and temperature measurements, along with instrument/housing diagnostics. Open a device page to see the products currently available for selection.
+
+| Instrument / site | Data page | Measurements listed for this device |
+|---|---|---|
+| CORK 1026B | [Oceans 3.0](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=117313) | DART pressure residual; housing temperature; instrument clock; seafloor pressure; uncompensated borehole pressure; uncompensated seafloor pressure |
+| CORK 1027C | [Oceans 3.0](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1189132) | Borehole P-sensor temperature; borehole pressure at 600 mbsf; DART pressure residual; housing temperature; instrument clock; P-sensor temperature; seafloor pressure |
+| CORK 1027C (additional page; confirm device) | [DataSearch](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=120017) | Confirm device identity and products on the linked page before use |
+| Autonomous pressure at 1362B (disconnected device) | [DataSearch](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1220142) · [instrument workflow](https://data.oceannetworks.ca/app/devices/95306#workflow_tab) | DART pressure residual; housing temperature; instrument clock; P-sensor temperature; seafloor pressure; uncompensated borehole pressures 1 and 2 |
+| Autonomous pressure at 1362A | [Oceans 3.0](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1219570) | DART pressure residual; housing temperature; instrument clock; seafloor pressure; uncompensated borehole pressures 1 and 2; uncompensated seafloor pressure |
+
+These are deployment-specific device links, not a complete inventory of Cascadia Basin measurements. Browse the [Cascadia Basin device list](https://data.oceannetworks.ca/DataSearch?locationCode=CBN) to find other instruments and deployments. See [Data Quality](6-data-quality-qaqc.qmd#oceans-30) for QC guidance.
+
+:::
+
+## Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)
+
+::: {.callout-note collapse="true" title="NEPTUNE seismic waveforms (IRIS DMC network code NV)"}
+
+Ocean Networks Canada seismic instruments on NEPTUNE are archived by IRIS DMC under network code NV. The [IRIS seismic map](https://ds.iris.edu/gmap/#network=NV&starttime=2009-01-01T00:00:00&endtime=2599-12-31T23:59:59&planet=earth) can be used to explore the available waveforms. Check the stations, channels, time coverage, and associated metadata for the interval selected.
+
+:::

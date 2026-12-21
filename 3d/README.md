@@ -42,7 +42,7 @@ Open [http://localhost:8000/3d/](http://localhost:8000/3d/). Serve the repositor
 
 ## Data sources and status
 
-The viewer illustrates the seafloor and CORK infrastructure for the [Solid Carbon](https://solidcarbon.ca/) project. The 5× model exaggerates vertical dimensions; consult its on-screen scale note when interpreting it.
+The viewer illustrates the seafloor and CORK infrastructure for the [Solid Carbon](https://solidcarbon.ca/) project. The 5× model exaggerates vertical dimensions and displays an on-screen scale note.
 
 ## Related projects
 

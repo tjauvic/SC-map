@@ -8,6 +8,8 @@ project:
     - style.css
     - data/**
     - images/**
+    - templates/**
+    - js/**
 
 website:
   title: Solid Carbon Data Handbook
@@ -23,7 +25,6 @@ website:
       - sections/6-data-quality-qaqc.qmd
       - sections/7-data-citation-licensing.qmd
       - sections/8-metadata-file-format.qmd
-      - sections/9-core-gallery.qmd
       - sections/10-science-publications.qmd
   navbar:
     background: transparent

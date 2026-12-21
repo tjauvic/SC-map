@@ -6,15 +6,13 @@ Metadata guidance is organized by data source. Expand a source below for its fie
 
 ::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
 
-Use the product description to identify a LORE report and its fields. Use the expedition or leg report to confirm how the data were collected. **Expedition-specific methods and explanatory notes are the primary metadata for instruments, sampling, and shipboard procedures; LORE field descriptions alone do not provide that context.**
+## Find the metadata
 
-## Find fields and methods
+1. Identify the LORE report code from your report page or the relevant entry in [Data Products](4-data-products.qmd).
+2. In [Data Products](4-data-products.qmd), expand **LORE report descriptions** and open **Field definitions** for that report. These provide LORE's definitions for the returned columns.
+3. Use the expedition prefix in the hole ID to find the corresponding methods or explanatory notes below. Search within the publication for your measurement or instrument. These sources describe how data were collected; field definitions alone do not provide that context.
 
-1. In [Data Products](4-data-products.qmd), expand the data type associated with your LORE report code.
-2. Expand **Field definitions** under **LORE report descriptions** to look up column names and their meanings.
-3. Use the expedition prefix to find the corresponding expedition or leg methods below. Check the methods subsection for your measurement.
-
-| Hole ID prefix | Primary expedition/leg metadata |
+| Hole ID prefix | Expedition/leg methods and explanatory notes |
 |---|---|
 | `146` | [ODP Leg 146 Explanatory Notes](https://www-odp.tamu.edu/publications/146_1_IR/VOLUME/CHAPTERS/ir146pt1_02.pdf) |
 | `168` | [ODP Leg 168 Methods](https://www-odp.tamu.edu/publications/168_IR/03_CHAP.PDF) |
@@ -23,12 +21,41 @@ Use the product description to identify a LORE report and its fields. Use the ex
 | `327` | [IODP Expedition 327 Methods](https://publications.iodp.org/proceedings/327/102/102_.htm) |
 | `328` | [IODP Expedition 328 Preliminary Report](https://publications.iodp.org/preliminary_report/328/) (no dedicated methods chapter identified) |
 
-Procedures can differ between expeditions, so matching field names do not guarantee identical settings or comparability.
+## Preserve the metadata
 
-## Preserve context when saving data
-
-Keep the original column names and units. Record the report code, hole, full LORE request URL, and access date with your downloaded table. Preserve an unchanged copy before transforming or combining data, and document your changes.
+Keep the original column names and units. Record the report code, hole, full LORE request URL, expedition/leg methods source, and access date with your downloaded table. Preserve an unchanged copy before transforming or combining data, and document your changes. Procedures can differ between expeditions, so matching field names do not guarantee identical settings or comparability.
 
 For citations, see [Data Citation and Licensing](7-data-citation-licensing.qmd).
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada (Oceans 3.0)"}
+
+## Find the metadata
+
+1. Open a device's [Oceans 3.0 Data Search page](5-data-access.qmd#oceans-30) and submit a search for the required time range and data products.
+2. In the completed search cart, use the separate **metadata** download link as well as the **data products** link. ONC says the metadata download usually includes an ISO 19115 XML file and `searchStatusUpdatesLog.txt`. Search results are only kept for a limited time, so download these files when the search completes.
+3. For a saved query, find its Query PID in the completed search details or search history. Use the [Dataset Metadata Service](https://wiki.oceannetworks.ca/spaces/DP/pages/78414656/Dataset+Metadata+Service) with that Query PID to retrieve JSON containing the query details and a link to the parent dataset's DataCite metadata. The query details include the selected data product/options, time range, creation date, and file extension.
+4. Use the device and data product documentation linked from the Oceans 3.0 page to interpret sensor names, units, and product-specific fields; the ISO metadata and search log serve different purposes and may not define every measurement.
+
+See ONC's instructions for [downloading data products and metadata](https://wiki.oceannetworks.ca/spaces/DP/pages/160890887/Downloading+Data+Products+from+Data+Search) and its [Data Search help](https://wiki.oceannetworks.ca/pages/viewpage.action?pageId=45407655).
+
+## Preserve the metadata
+
+Keep the metadata download, search status log, and data products together. Record the device identifier, Query PID or search ID, data product, selected time range, units, sampling or resampling options, and QA/QC flags or annotations. Product formats and fields vary by instrument and request. Consult ONC's [QA/QC documentation](https://wiki.oceannetworks.ca/spaces/DP/pages/42174414/Quality+Assurance+Quality+Control) when interpreting flags.
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)"}
+
+## Find the metadata
+
+Use the [EarthScope FDSN Station service](https://service.earthscope.org/fdsnws/station/1/) to retrieve station metadata for the Ocean Networks Canada NEPTUNE instruments archived under network code `NV`. Select the network, station, location, channel, and time range that match the waveform request. Request `level=station` for station details, `level=channel` for channel and epoch details, or `level=response` to retrieve instrument response information needed for response correction. The default XML output is FDSN StationXML; the service also documents text formats and query parameters.
+
+The [IRIS seismic map](https://ds.iris.edu/gmap/#network=NV&starttime=2009-01-01T00:00:00&endtime=2599-12-31T23:59:59&planet=earth) can help identify stations and time coverage. Use the station and channel identifiers shown for the selected data when querying the metadata service; the map itself is not a substitute for downloading StationXML.
+
+## Preserve the metadata
+
+Keep the StationXML response with the waveform files. Record the Ocean Networks Canada/NEPTUNE source, network code, station, location, channel, start and end times, sample rate, units, metadata query, and access date so the waveforms can be interpreted and, where needed, corrected appropriately.
 
 :::

@@ -13,7 +13,7 @@ A [Quarto website](https://quarto.org/docs/websites/) for discovering, understan
 - Explore the priority holes with the map and 3D viewer.
 - Browse data-product descriptions, LORE report definitions and expedition methods.
 - Find information on data access, quality, citation, licensing and file formats.
-- Explore core imagery and research publications.
+
 
 ## Run locally
 
@@ -36,16 +36,22 @@ To render the static site without starting a preview server, run `quarto render`
 | `types/` | IODP/ODP product descriptions included in the Data Products page |
 | `_lore-report-details.qmd` | Shared LORE report and methods rendering |
 | `data/` | Hole metadata, coverage, links, report descriptions and methods sources |
+| `templates/` | Templates for data sources and publications |
+| `js/` | Publication page rendering |
 | `images/`, `style.css` | Images and site styling |
 | `docs/` | Rendered output |
 
 See the [data file README](data/README.md) for details about the report descriptions, methods sources and coverage files.
 
-To add an IODP/ODP product, add a description under `types/` with calls to `renderProductLinks` and `renderLoreReports` using its LORE report codes. Include the description in a collapsed callout in the IODP/ODP section of `sections/4-data-products.qmd`. Add products from other sources in their own sections of that page. Add new standalone pages under `sections/` and to the sidebar contents in `_quarto.yml`.
+To add or remove a publication, edit [`data/publications.json`](data/publications.json). The [publication template](templates/publication-template.json) and [data file README](data/README.md#publications) explain the fields, tags, and citation.
+
+[`templates/data-source-template.md`](templates/data-source-template.md) lists the handbook sections used to document a data source. For an IODP/ODP product, add its description under `types/` with calls to `renderProductLinks` and `renderLoreReports` using its LORE report codes, then include it in a collapsed callout under the IODP/ODP heading in `sections/4-data-products.qmd`. Add other source products under their own headings on that page.
+
+Add standalone pages under `sections/` and add them to the sidebar in `_quarto.yml`. Files whose names begin with `_` are not rendered as standalone pages.
 
 ## Data sources and status
 
-The handbook links to ODP/IODP data and expedition publications as well as other research sources. It is a living, incomplete document; sections marked as awaiting expert review have not yet been checked by a specialist. Verify interpretation and reuse against the linked sources.
+The handbook links to ODP/IODP data and expedition publications as well as other research sources. It is incomplete; sections marked as awaiting expert review have not yet been checked by a specialist.
 
 ## Related projects
 

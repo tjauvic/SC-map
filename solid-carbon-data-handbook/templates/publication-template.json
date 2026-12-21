@@ -1,0 +1,11 @@
+{
+  "title": "Replace with publication title",
+  "authors": ["First author", "Second author"],
+  "date": "2026-01-01",
+  "type": "Journal article",
+  "venue": "Journal, publisher, or institution",
+  "doi": "",
+  "url": "https://example.org/publication",
+  "tags": ["Engineering", "Geoscience"],
+  "citation": "Author, A., & Author, B. (2026). Replace with publication title. Journal Name, 1(2), 1–10. https://doi.org/10.example/identifier"
+}

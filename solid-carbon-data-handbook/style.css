@@ -101,3 +101,140 @@ h1.title, main h1 {
     border-bottom: 3px solid #daaa00;
     padding-bottom: 0.3em;
 }
+
+.available-data-more {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .25em;
+  max-width: 100%;
+  vertical-align: baseline;
+}
+
+.available-data-more > summary {
+  order: 2;
+  cursor: pointer;
+  color: var(--bs-link-color);
+}
+
+.available-data-more > .available-data-extra {
+  order: 1;
+}
+
+.available-data-more .available-data-less-label,
+.available-data-more[open] .available-data-more-label {
+  display: none;
+}
+
+.available-data-more[open] .available-data-less-label {
+  display: inline;
+}
+
+.publication-chart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 46rem;
+  margin: 1.5rem auto;
+  padding: 1rem 0;
+}
+
+.publication-chart-caption {
+  margin: 0;
+  color: #405c61;
+  font-size: .9rem;
+  text-align: center;
+}
+
+.publication-pie {
+  width: min(360px, 100%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  -webkit-mask: radial-gradient(circle, transparent 39.9%, #000 40%);
+  mask: radial-gradient(circle, transparent 39.9%, #000 40%);
+}
+
+.publication-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .55rem 1.5rem;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #334b50;
+  font-size: .9rem;
+}
+
+.publication-legend li {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+}
+
+.publication-swatch {
+  flex: 0 0 .85em;
+  height: .85em;
+  border-radius: .2rem;
+  border: 1px solid #0003;
+}
+
+.publication-entry {
+  border-top: 1px solid #d0d7de;
+  padding: .5rem 0 1rem;
+}
+
+.publication-entry h3 {
+  margin-top: .5rem;
+}
+
+.publication-entry p {
+  margin-bottom: .35rem;
+}
+
+.publication-citation {
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
+.publication-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin: .4rem 0;
+}
+
+.publication-copy-button {
+  color: #155e6b;
+  background: #fff;
+  border: 1px solid #4797a8;
+  border-radius: .3rem;
+  padding: .2rem .55rem;
+}
+
+.publication-copy-button:hover {
+  background: #e8f2f3;
+}
+
+.publication-copy-status {
+  font-size: .9em;
+}
+
+.publication-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  list-style: none;
+  margin: .5rem 0;
+  padding: 0;
+}
+
+.publication-tags li {
+  background: #e8f2f3;
+  border: 1px solid #a9cbce;
+  border-radius: .75rem;
+  padding: .1rem .5rem;
+  font-size: .85em;
+}

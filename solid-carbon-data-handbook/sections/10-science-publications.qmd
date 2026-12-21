@@ -1,6 +1,22 @@
 ---
 title: Science and Publications
 ---
-::: {.callout-note title="Stub"}
-What has been published related to solid carbon, or to sites associated with solid carbon. Highlight NSF and spotlight solid carbon researchers.
-:::
+
+This collection includes publications directly connected to Solid Carbon or its funding, including work about the project that was not necessarily funded by it. Inclusion does not imply a particular funding source. Magazine articles and conference papers without DOIs are excluded. This list is a working collection, not a complete bibliography.
+
+## Areas of interest
+
+Publications can have more than one tag. Each publication contributes a total weight of one, divided equally among its tags; the chart shows the resulting share for each area, not the percentage of publications carrying that tag. Tags are editorial and may be refined as the collection grows.
+
+```{=html}
+<div id="publication-summary" aria-live="polite">Loading publication summary…</div>
+```
+
+## Publications
+
+Publications are listed by publication date, newest first. Citations use an APA-style reference format; select **Copy citation** to copy one as plain text, or select a title or DOI to open the publisher or repository page. The citation's publication year may differ from the date shown for an earlier online release.
+
+```{=html}
+<div id="publication-list" aria-live="polite">Loading publications…</div>
+<script type="module" src="../js/publications.js"></script>
+```

@@ -1,6 +1,27 @@
 ---
 title: Data Quality
 ---
-::: {.callout-note title="Stub"}
-Assessing the data quality, how we track it, how the ODP/IODP assess it. What tools we offer to assess it
+
+Data quality guidance is organized by source. Expand a source for its quality indicators and checks.
+
+::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
+
+LORE availability and record counts show that a report returned records; they do not establish that measurements are complete, calibrated, or suitable for a particular analysis. Check the report fields and the expedition or leg methods for instrument setup, sampling, units, and known limitations. Compare like measurements from the same method and expedition, and document missing values or transformations before combining data.
+
+The handbook's [Data Products](4-data-products.qmd) descriptions summarize known product-specific caveats. They are awaiting expert review; consult the linked expedition publications and original reports before interpreting measurements.
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada (Oceans 3.0)" #oceans-30}
+
+ONC provides QA/QC descriptors or flags for data where quality control has been applied. Read the flags and annotations with the downloaded values; do not treat flagged, cleaned, averaged, or interpolated products as interchangeable. Product options determine whether data are filtered, so record the selected product and options.
+
+Consult ONC's [QA/QC documentation](https://wiki.oceannetworks.ca/spaces/DP/pages/42174414/Quality+Assurance+Quality+Control) for flag meanings and processing details. Check instrument annotations and deployment history for commissioning periods, instrument changes, and other context relevant to a time series.
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)"}
+
+For these Ocean Networks Canada seismic records, verify the station, channel, sample interval, time coverage, and response metadata for the selected data before analysis. Check the station information and data-quality notes available through IRIS DMC; a station appearing on the map does not by itself establish that a requested interval is complete or suitable for a specific analysis.
+
 :::

@@ -27,7 +27,7 @@ between the to-scale and 5x vertical seafloor models and the CORK at Hole 327-U1
 
 :::
 
-## The 24 Holes
+## IODP/ODP data in LORE
 
 Priority groups are organized by role in the Solid Carbon study: **Primary** covers the injection site and the key monitoring holes; **Secondary** covers the nearby sites commonly used to characterize the locale; **Reference** marks the regional comparison holes. Available data lists all reports with non-zero record counts in `coverage.csv`, including reports without handbook product descriptions. Select a report to open its LORE link for that hole. The expedition methods link opens the methods chapter used to document that expedition's setup; Expedition 328 links to its preliminary report because no dedicated methods chapter is available.
 
@@ -65,6 +65,7 @@ methodCatalogData = FileAttachment("/data/expedition-methods.json").json()
 expeditionMethods = methodCatalogData.expeditions
 
 linkMap = new Map(links.map(d => [d.hole_spec + "|" + d.report_name, d]))
+renderAvailableLinks = items => items.map((item, i) => html`${i ? html`<span>, </span>` : ""}<a href="${item.url}" target="_blank" rel="noopener">${item.label}</a>`)
 
 tableRows = holes.map(({id, priority}) => {
     const [expedition, siteAndHole] = id.split("-")
@@ -105,10 +106,37 @@ html`<table class="table">
             <td>${row.hole}</td>
             <td>${row.priority}</td>
             <td>${row.available.length
-                ? html`${row.available.map((item, i) => html`<a href="${item.url}" target="_blank" rel="noopener">${item.label}</a>${i < row.available.length - 1 ? html`<span>, </span>` : ""}`)}`
+                ? html`${renderAvailableLinks(row.available.slice(0, 3))}${row.available.length > 3
+                    ? html`<details class="available-data-more"><summary><span class="available-data-more-label">Show ${row.available.length - 3} more</span><span class="available-data-less-label">Show less</span></summary><span class="available-data-extra">${renderAvailableLinks(row.available.slice(3))}</span></details>`
+                    : ""}`
                 : "No records found"}</td>
             <td><a href="${row.methods.link.url}" target="_blank" rel="noopener">${row.methods.title}</a></td>
         </tr>`)}
     </tbody>
 </table>`
 ```
+
+## Other monitoring and seismic data
+
+The table above summarizes LORE reports and record counts; it does not track Oceans 3.0 or NEPTUNE seismic data availability.
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada (Oceans 3.0)"}
+
+Oceans 3.0 provides time-series measurements from instruments in Cascadia Basin. Browse the [Cascadia Basin device list](https://data.oceannetworks.ca/DataSearch?locationCode=CBN) to find current and past instruments, including deployments that are not listed below.
+
+- [CORK 1026B](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=117313)
+- [CORK 1027C](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1189132) · [additional DataSearch page](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=120017) (confirm device details)
+- [Autonomous pressure at 1362B](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1220142) (disconnected) · [instrument workflow](https://data.oceannetworks.ca/app/devices/95306#workflow_tab)
+- [Autonomous pressure at 1362A](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1219570)
+
+See [Data Access](5-data-access.qmd#oceans-30-data) for the measurements associated with each device and instructions for requesting data.
+
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)"}
+
+Ocean Networks Canada seismic instruments on the NEPTUNE network are archived by IRIS DMC under network code NV. Explore them using the [IRIS seismic map](https://ds.iris.edu/gmap/#network=NV&starttime=2009-01-01T00:00:00&endtime=2599-12-31T23:59:59&planet=earth). Station and time coverage depend on the selected stations and date range.
+
+See [Data Access](5-data-access.qmd#seismic-data) for the access link.
+
+:::

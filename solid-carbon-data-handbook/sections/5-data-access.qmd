@@ -1,25 +1,42 @@
 ---
 title: Data Access
 ---
-::: {.callout-note title="Stub"}
-Where and how to access each type of data
+
+Data access guidance is organized by source. Expand a source for its access links and instructions.
+
+::: {.callout-note collapse="true" title="IODP/ODP data accessed through LORE"}
+
+Open LORE data either from the available-data table on [Data Exploration](3-data-exploration-map.qmd), or from the data-type section on [Data Products](4-data-products.qmd). Select the link for the hole and report you need.
+
+Once the LORE report is open, download the data as a CSV file. You can also copy the table directly from the page and paste it into Excel or Google Sheets when the table has fewer than 200 rows. For tables with 200 rows or more, use the CSV download as not all rows may be visible on the preview page.
+
 :::
 
-This page is about *how to get availble data*. For an understanding of the available data types, view `Data Products`.
+::: {.callout-note collapse="true" title="Ocean Networks Canada (Oceans 3.0)" #oceans-30}
 
-## Which method to use?
+Oceans 3.0 provides time-series data from instruments deployed in Cascadia Basin. Open a device's data page below, choose the time range and data products, add the request to your cart, and process it to view or download the results. Oceans 3.0 may require you to sign in. See [Ocean Networks Canada's Data Search help](https://wiki.oceannetworks.ca/pages/viewpage.action?pageId=45407655) for details. Device pages are specific to an instrument deployment; a replacement or redeployment may have a different device ID.
 
-At the moment there are 2 ways of accesing the LORE data.
+### CORK and autonomous pressure measurements
 
-First, following a link from the data-exploration page or from a data-product section will lead you to the LORE query request page for the data type. From this page you can copy and paste the output into an excel or google sheets document to get a local copy of the table.
+- **CORK 1026B** — [Open the Oceans 3.0 data page](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=117313) for DART pressure residual, housing temperature, instrument clock, seafloor pressure, uncompensated borehole pressure, and uncompensated seafloor pressure.
+- **CORK 1027C** — [Open the Oceans 3.0 data page](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1189132) for borehole P-sensor temperature, borehole pressure at 600 mbsf, DART pressure residual, housing temperature, instrument clock, P-sensor temperature, and seafloor pressure. An [additional DataSearch page](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=120017) was also supplied for this site; its device and measurement details should be confirmed on the page.
+- **Autonomous pressure at 1362B** — The [device page](https://data.oceannetworks.ca/app/devices/95306#workflow_tab) lists the instrument workflow. The [DataSearch page for the disconnected device](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1220142) is for DART pressure residual, housing temperature, instrument clock, P-sensor temperature, seafloor pressure, and uncompensated borehole pressures 1 and 2.
+- **Autonomous pressure at 1362A** — [Open the Oceans 3.0 data page](https://data.oceannetworks.ca/DataSearch?treeType=17&siteDevice=1219570) for DART pressure residual, housing temperature, instrument clock, seafloor pressure, uncompensated borehole pressures 1 and 2, and uncompensated seafloor pressure.
 
-Second, the results of most LORE queries for the 24 boreholes of interest have been archived in the solid carbon google drive. Download the file with the matching query and hole in its name. For example to find Moisture and Density data for hole 1362A, navigate or search directly for *327-U1362A Moisture and Density (MAD)* file.
+### Find other measurements in Cascadia Basin
 
-## Coming soon?
+Open the [Cascadia Basin device list](https://data.oceannetworks.ca/DataSearch?locationCode=CBN), or browse to it in Oceans 3.0:
 
-Potentially the option to access the data directly through Oceans 3.0 if data is ingested.
+1. Open [Data Search](https://data.oceannetworks.ca/DataSearch) and set the location-tree view to **Location**.
+2. Expand **Pacific**, then **North East Pacific**, then **Cascadia Basin**.
+3. Browse locations and instruments. Select a location or instrument to see its available measurements and data pages.
 
-## How to access the data through the site
-- Currently these will link directly to the original LORE records, but can be changed to link to Oceans 3.0 after records are ingested, or to the google sheet if preffered.
-- If looking for a specific measuremnent type, go to the associated types page to see a list of boreholes with matching records
-- If looking for all the available data for a partiuclar hole, go to the data exploration page and scroll down to the table at the bottom for a list of available data types organized by hole
+:::
+
+::: {.callout-note collapse="true" title="Ocean Networks Canada seismic data on NEPTUNE (IRIS DMC)" #seismic-data}
+
+Ocean Networks Canada seismic instruments on the NEPTUNE network are archived by IRIS DMC under network code NV. Open the [IRIS seismic data map](https://ds.iris.edu/gmap/#network=NV&starttime=2009-01-01T00:00:00&endtime=2599-12-31T23:59:59&planet=earth) to explore the network. The map is set to show data from 2009 onward; check station and time coverage for the data you need.
+
+Check the selected stations and time interval before downloading; network and station availability can change over time.
+
+:::
