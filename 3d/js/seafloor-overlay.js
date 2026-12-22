@@ -49,7 +49,6 @@ const layerLabels = [
     { text: "Seafloor", color: "#a0d5ff", y: 0, optional: true },
     { text: "Sediments", color: "#d9cdb8", y: -160, optional: true },    // seafloor to top of basement
     { text: "Upper pillow basalt", color: "#898e95", y: -362.1 },
-    { text: "Hyaloclastite breccia", color: "#c4aa89", y: -403.6 },
     { text: "Massive & sheet flows", color: "#6c737c", y: -421.0 },
     { text: "Lower pillow basalt", color: "#9b959e", y: -473.1 },
     { text: "Undifferentiated basalt", color: "#616169", y: -604.0 },

@@ -26,6 +26,10 @@ quarto preview
 
 To render the static site without starting a preview server, run `quarto render` from the handbook directory. Output is written to `docs/`. The embedded map and 3D viewer use their online URLs.
 
+## Deployment
+
+GitHub Pages uses **GitHub Actions** as its source. `.github/workflows/publish.yml` renders the handbook and deploys it alongside the map and 3D viewer. Publishing directly from the repository branch does not render the handbook.
+
 ## Project layout
 
 | Path | Purpose |
